@@ -1,0 +1,3008 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Lukas Concept · İç Mimarlık, Mobilya, İnşaat</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lukas Concept — Bodrum merkezli iç mimarlık, mobilya atölyesi, müteahhitlik, hospitality ve havuz tasarımı. Temelde tecrübe, zirvede Lukas.">
+<template id="__bundler_thumbnail" data-bg-color="#0F3D3E">
+  <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <rect width="200" height="200" fill="#0F3D3E"/>
+    <circle cx="100" cy="100" r="62" fill="none" stroke="#FBF6E9" stroke-width="2"/>
+    <circle cx="100" cy="100" r="48" fill="none" stroke="#C8932A" stroke-width="1" opacity="0.6"/>
+    <text x="100" y="118" text-anchor="middle" font-family="serif" font-style="italic" font-size="64" font-weight="600" fill="#C8932A">L</text>
+  </svg>
+</template>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400..700;1,400..700&family=Fraunces:ital,wght@0,400..900;1,400..900&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>/* ============================================================
+   LUKAS CONCEPT — Web sitesi
+   Marka kiti: BodrumPool · Renk Kartelası v1
+   ============================================================ */
+
+:root {
+  /* Birincil palet — Bodrumpool brand kit v1 */
+  --cream: #FBF6E9;     /* 02 · Surface */
+  --cream-2: #F1E6CD;   /* Soft surface · Kum */
+  --sand: #F1E6CD;
+  --gold: #C8932A;      /* 03 · Accent — max %10 alan */
+  --gold-soft: #E2B45A;
+  --teal: #0F3D3E;      /* 01 · Anchor */
+  --teal-700: #0E2D2E;
+  --teal-800: #0D2627;
+  --stone: #1A2E2F;     /* Depth · Taş */
+  --turquoise: #7FBFC8; /* Pool water — havuz bağlamına özel */
+  --ink: #0F3D3E;
+  --line: rgba(15, 61, 62, 0.18);
+  --line-soft: rgba(15, 61, 62, 0.10);
+  --line-cream: rgba(251, 246, 233, 0.18);
+
+  /* Tonal skala — Teal anchor */
+  --teal-50:  #ECEFF0;
+  --teal-100: #CAD4D5;
+  --teal-200: #A4B5B6;
+  --teal-300: #748E8F;
+  --teal-400: #446868;
+  --teal-500: #0F3D3E;
+  --teal-600: #0E3536;
+  --teal-900: #0D2021;
+
+  /* Tonal skala — Krem surface */
+  --cream-50:  #FFFEFD;
+  --cream-200: #FDFCF7;
+  --cream-400: #FCF8EE;
+  --cream-500: #FBF6E9;
+  --cream-700: #979992;
+
+  /* Tonal skala — Altın accent */
+  --gold-100: #F3E7D0;
+  --gold-300: #DFC083;
+  --gold-500: #C8932A;
+  --gold-700: #795F23;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+
+::selection { background: var(--gold); color: var(--cream); }
+
+/* ====== Type scale ====== */
+.serif { font-family: "Playfair Display", "Times New Roman", serif; }
+.sans { font-family: "Inter", system-ui, sans-serif; }
+.italic-gold em, em.gold { font-style: italic; color: var(--gold); font-weight: 500; }
+.eyebrow {
+  font-size: 11px; letter-spacing: 0.38em; text-transform: uppercase;
+  font-weight: 700; color: var(--gold);
+}
+.eyebrow .dot { display: inline-block; width: 6px; height: 6px; background: var(--gold); border-radius: 50%; vertical-align: middle; margin: 0 12px 2px 0; }
+.subtle { opacity: 0.7; }
+
+h1, h2, h3, h4 { font-family: "Playfair Display", serif; font-weight: 600; margin: 0; letter-spacing: -0.02em; line-height: 0.98; }
+p { margin: 0; }
+
+/* ====== Layout primitives ====== */
+.wrap { width: 100%; max-width: 1440px; margin: 0 auto; padding: 0 56px; }
+.wrap-wide { width: 100%; max-width: 1600px; margin: 0 auto; padding: 0 48px; }
+.section { padding: 140px 0; position: relative; }
+.section-sm { padding: 96px 0; }
+.section-divider { height: 1px; background: var(--line); width: 100%; }
+
+.bg-cream { background: var(--cream); color: var(--ink); }
+.bg-sand { background: var(--cream-2); color: var(--ink); }
+.bg-teal { background: var(--teal); color: var(--cream); }
+.bg-teal .eyebrow { color: var(--gold-soft); }
+.bg-stone { background: var(--stone); color: var(--cream); }
+
+/* ====== Header / Nav ====== */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 22px 48px;
+  display: flex; align-items: center; justify-content: space-between;
+  background: rgba(251, 246, 233, 0.0);
+  transition: background 0.35s ease, padding 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+  border-bottom: 1px solid transparent;
+}
+.nav.scrolled {
+  background: rgba(251, 246, 233, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding: 14px 48px;
+  border-bottom: 1px solid var(--line-soft);
+}
+.nav.dark {
+  color: var(--cream);
+}
+.nav.dark.scrolled {
+  background: rgba(15, 61, 62, 0.92);
+  border-bottom-color: var(--line-cream);
+}
+
+.nav-logo {
+  display: flex; align-items: center; gap: 12px;
+  cursor: pointer;
+}
+.nav-logo-mark {
+  width: 36px; height: 36px;
+  border: 1.2px solid currentColor;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: "Playfair Display", serif;
+  font-size: 17px; font-style: italic; font-weight: 600;
+  position: relative;
+}
+.nav-logo-mark::after {
+  content: ""; position: absolute; inset: 4px;
+  border: 0.5px solid currentColor; border-radius: 50%;
+  opacity: 0.4;
+}
+.nav-logo-wordmark { display: flex; flex-direction: column; line-height: 1; }
+.nav-logo-wordmark .w {
+  font-family: "Playfair Display", serif; font-size: 21px; font-weight: 600;
+  letter-spacing: 0.06em;
+}
+.nav-logo-wordmark .s {
+  font-size: 9px; letter-spacing: 0.34em; opacity: 0.65;
+  text-transform: uppercase; font-weight: 600; margin-top: 4px;
+}
+
+.nav-links {
+  display: flex; align-items: center; gap: 36px;
+  font-size: 12.5px; letter-spacing: 0.18em; text-transform: uppercase;
+  font-weight: 600;
+}
+.nav-links a {
+  position: relative;
+  padding: 8px 0;
+  cursor: pointer;
+  opacity: 0.85;
+  transition: opacity 0.2s;
+}
+.nav-links a:hover { opacity: 1; }
+.nav-links a.active { opacity: 1; }
+.nav-links a.active::after {
+  content: ""; position: absolute; bottom: 0; left: 0; right: 0;
+  height: 1px; background: var(--gold);
+}
+
+.nav-right { display: flex; align-items: center; gap: 24px; }
+.lang-switch {
+  display: flex; font-size: 11px; letter-spacing: 0.18em;
+  font-weight: 700; gap: 0; align-items: center;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 4px;
+  opacity: 0.7;
+}
+.lang-switch button {
+  background: none; border: 0; color: inherit;
+  padding: 4px 10px; border-radius: 999px;
+  font: inherit; letter-spacing: inherit;
+  cursor: pointer;
+}
+.lang-switch button.active {
+  background: var(--gold); color: var(--cream); opacity: 1;
+}
+.nav.dark .lang-switch button.active { color: var(--teal); }
+
+.btn-contact {
+  font-size: 11.5px; letter-spacing: 0.22em; font-weight: 700;
+  text-transform: uppercase;
+  padding: 12px 22px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex; align-items: center; gap: 10px;
+  transition: background 0.2s, color 0.2s;
+  background: none;
+  color: inherit;
+}
+.btn-contact:hover { background: var(--gold); border-color: var(--gold); color: var(--cream); }
+.btn-contact .arr { display: inline-block; transform: translateX(0); transition: transform 0.2s; }
+.btn-contact:hover .arr { transform: translateX(3px); }
+
+/* ====== Hero ====== */
+.hero {
+  min-height: 100vh;
+  padding: 140px 48px 80px;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 64px;
+  align-items: end;
+}
+.hero-left { position: relative; z-index: 2; }
+.hero-meta {
+  display: flex; gap: 48px; margin-bottom: 56px;
+  font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase;
+  font-weight: 600; color: var(--ink); opacity: 0.65;
+}
+.hero-meta .m b { color: var(--gold); opacity: 1; font-weight: 700; margin-right: 8px; }
+
+.hero-title {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(110px, 17vw, 260px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 0.85;
+  margin: 0;
+  position: relative;
+}
+.hero-title .em { font-style: italic; color: var(--gold); font-weight: 500; }
+.hero-title .row { display: block; }
+
+.hero-sub {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  margin-top: 36px; padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+.hero-sub-tag {
+  font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase;
+  font-weight: 700;
+}
+.hero-sub-desc {
+  max-width: 360px;
+  font-size: 13.5px; line-height: 1.6; opacity: 0.78;
+}
+
+.hero-right {
+  position: relative;
+  height: 70vh;
+  min-height: 480px;
+  display: flex; flex-direction: column; gap: 16px;
+}
+.hero-image {
+  flex: 1;
+  background: var(--teal);
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+}
+.hero-image::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(15,61,62,0) 50%, rgba(15,61,62,0.55) 100%);
+  pointer-events: none;
+}
+.hero-image-meta {
+  position: absolute; bottom: 18px; left: 20px; right: 20px;
+  display: flex; justify-content: space-between; align-items: flex-end;
+  color: var(--cream); z-index: 2;
+  font-size: 10.5px; letter-spacing: 0.28em; text-transform: uppercase;
+  font-weight: 600;
+}
+.hero-image-meta .ttl { font-family: "Playfair Display", serif; font-size: 16px; font-style: italic; letter-spacing: 0; text-transform: none; font-weight: 500; }
+
+.hero-scroll {
+  position: absolute; bottom: 36px; left: 48px;
+  display: flex; align-items: center; gap: 14px;
+  font-size: 10px; letter-spacing: 0.32em; text-transform: uppercase;
+  font-weight: 700; opacity: 0.6;
+}
+.hero-scroll .line {
+  width: 60px; height: 1px; background: currentColor; position: relative; overflow: hidden;
+}
+.hero-scroll .line::after {
+  content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 30%; background: var(--gold);
+  animation: scrollLine 2.4s ease-in-out infinite;
+}
+@keyframes scrollLine {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(330%); }
+}
+
+/* ====== Wave divider — Brand kit imza motifi ====== */
+.wave-divider {
+  width: 100%; display: block; line-height: 0; overflow: hidden;
+}
+.wave-divider svg { width: 100%; height: 18px; display: block; }
+.wave-divider path { fill: none; stroke: currentColor; stroke-width: 1.3; opacity: 0.45; }
+.wave-divider.on-teal { color: var(--cream); background: var(--teal); }
+.wave-divider.on-cream { color: var(--teal); background: var(--cream); }
+
+/* parallax helper */
+.parallax { will-change: transform; }
+
+/* ====== Section heading ====== */
+.section-head {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 64px; align-items: end;
+  margin-bottom: 80px;
+}
+.section-head .num {
+  font-family: "Playfair Display", serif;
+  font-size: 14px; font-style: italic; color: var(--gold);
+  display: flex; align-items: center; gap: 14px;
+  margin-bottom: 28px;
+}
+.section-head .num::before {
+  content: ""; width: 40px; height: 1px; background: var(--gold);
+}
+.section-head h2 {
+  font-size: clamp(48px, 5.4vw, 84px); line-height: 0.95;
+}
+.section-head .head-r {
+  max-width: 440px;
+  font-size: 14px; line-height: 1.7; opacity: 0.8;
+  padding-bottom: 8px;
+}
+
+/* ====== Services / Disciplines ====== */
+.disciplines { border-top: 1px solid var(--line); }
+.discipline {
+  display: grid; grid-template-columns: 80px 1fr 1.2fr 200px;
+  gap: 48px; align-items: center;
+  padding: 44px 0;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+  position: relative;
+  transition: padding 0.35s ease;
+}
+.discipline:hover { padding: 56px 0; }
+.discipline .d-num {
+  font-family: "Playfair Display", serif;
+  font-size: 14px; font-style: italic; color: var(--gold);
+}
+.discipline .d-name {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(28px, 3.4vw, 52px);
+  font-weight: 600; letter-spacing: -0.02em; line-height: 1;
+}
+.discipline .d-name em { font-style: italic; color: var(--gold); font-weight: 500; }
+.discipline .d-desc {
+  font-size: 14px; line-height: 1.65; opacity: 0.78;
+  max-width: 460px;
+}
+.discipline .d-arrow {
+  justify-self: end;
+  display: flex; align-items: center; gap: 14px;
+  font-size: 10.5px; letter-spacing: 0.28em; text-transform: uppercase;
+  font-weight: 700; opacity: 0.7;
+}
+.discipline .d-arrow svg { transition: transform 0.3s; }
+.discipline:hover .d-arrow svg { transform: translateX(6px); }
+
+/* ====== Featured projects grid ====== */
+.projects-grid {
+  display: grid; grid-template-columns: repeat(12, 1fr); gap: 32px;
+}
+.project-card {
+  cursor: pointer; position: relative; overflow: hidden;
+}
+.project-card .pc-image {
+  width: 100%; aspect-ratio: 4 / 5;
+  background: var(--stone); position: relative; overflow: hidden;
+  border-radius: 2px;
+}
+.project-card.wide .pc-image { aspect-ratio: 16 / 10; }
+.project-card .pc-image > .ph {
+  position: absolute; inset: 0;
+  transition: transform 0.8s cubic-bezier(.2,.6,.2,1);
+}
+.project-card:hover .pc-image > .ph { transform: scale(1.05); }
+.project-card .pc-meta {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  margin-top: 18px; gap: 24px;
+}
+.project-card .pc-name {
+  font-family: "Playfair Display", serif; font-size: 22px;
+  font-weight: 600; letter-spacing: -0.01em;
+}
+.project-card .pc-name em { font-style: italic; color: var(--gold); font-weight: 500; }
+.project-card .pc-cat {
+  font-size: 10.5px; letter-spacing: 0.26em; text-transform: uppercase;
+  font-weight: 600; opacity: 0.65;
+  white-space: nowrap;
+}
+.project-card .pc-loc {
+  font-size: 12px; opacity: 0.6; margin-top: 4px;
+}
+
+/* Photo placeholder treatments — abstract architectural patterns */
+.ph {
+  background-position: center; background-size: cover; background-repeat: no-repeat;
+}
+
+/* ====== Manifesto / large quote ====== */
+.manifesto {
+  padding: 140px 0 160px;
+  text-align: left;
+}
+.manifesto-quote {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 4.4vw, 68px);
+  font-weight: 500; letter-spacing: -0.022em; line-height: 1.08;
+  max-width: 1100px;
+}
+.manifesto-quote em { font-style: italic; color: var(--gold-soft); font-weight: 500; }
+.manifesto-meta {
+  margin-top: 64px;
+  display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px;
+  border-top: 1px solid var(--line-cream); padding-top: 48px;
+}
+.manifesto-meta .m-l { font-size: 10.5px; letter-spacing: 0.32em; text-transform: uppercase; font-weight: 700; opacity: 0.55; margin-bottom: 12px; }
+.manifesto-meta .m-v { font-family: "Playfair Display", serif; font-size: 22px; font-weight: 600; letter-spacing: -0.01em; }
+.manifesto-meta .m-v em { font-style: italic; color: var(--gold-soft); font-weight: 500; }
+
+/* ====== Stats ====== */
+.stats {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.stat {
+  padding: 56px 36px;
+  border-right: 1px solid var(--line);
+  position: relative;
+}
+.stat:last-child { border-right: 0; }
+.stat .s-num {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(56px, 7vw, 112px);
+  font-weight: 500; letter-spacing: -0.04em; line-height: 0.9;
+}
+.stat .s-num em { font-style: italic; color: var(--gold); font-weight: 500; }
+.stat .s-num .plus { color: var(--gold); font-style: italic; }
+.stat .s-l {
+  margin-top: 20px;
+  font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase;
+  font-weight: 700; opacity: 0.7;
+}
+.stat .s-d {
+  margin-top: 8px;
+  font-size: 13px; opacity: 0.65;
+}
+
+/* ====== Ventures ====== */
+.ventures {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px;
+  background: var(--line);
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.venture {
+  background: var(--cream);
+  padding: 48px 32px 40px;
+  display: flex; flex-direction: column;
+  min-height: 320px;
+  cursor: pointer;
+  transition: background 0.35s;
+  position: relative;
+}
+.venture:hover { background: var(--cream-2); }
+.venture.pool { background: var(--teal); color: var(--cream); }
+.venture.pool:hover { background: var(--teal-700); }
+.venture .v-mark {
+  width: 48px; height: 48px;
+  border: 1px solid currentColor; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 28px;
+  opacity: 0.85;
+  font-family: "Playfair Display", serif;
+  font-style: italic; font-size: 18px; font-weight: 600;
+}
+.venture .v-num {
+  font-size: 10.5px; letter-spacing: 0.28em; text-transform: uppercase;
+  font-weight: 700; opacity: 0.55; margin-bottom: 12px;
+}
+.venture .v-name {
+  font-family: "Playfair Display", serif; font-size: 28px;
+  font-weight: 600; letter-spacing: -0.015em; line-height: 1.05;
+  margin-bottom: 14px;
+}
+.venture .v-name em { font-style: italic; color: var(--gold); font-weight: 500; }
+.venture.pool .v-name em { color: var(--turquoise); }
+.venture .v-tag {
+  font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+  font-weight: 600; opacity: 0.65; margin-bottom: 18px;
+}
+.venture .v-desc { font-size: 13px; line-height: 1.6; opacity: 0.78; margin-top: auto; }
+.venture .v-link {
+  margin-top: 24px; font-size: 10.5px; letter-spacing: 0.28em;
+  text-transform: uppercase; font-weight: 700;
+  display: flex; align-items: center; gap: 10px;
+  opacity: 0.8;
+}
+
+/* ====== CTA banner ====== */
+.cta {
+  padding: 160px 0;
+  text-align: center;
+}
+.cta h2 {
+  font-size: clamp(56px, 7vw, 120px);
+  line-height: 0.95;
+}
+.cta h2 em { font-style: italic; color: var(--gold-soft); font-weight: 500; }
+.cta .cta-sub {
+  margin: 36px auto 56px;
+  max-width: 540px;
+  font-size: 14.5px; line-height: 1.7; opacity: 0.78;
+}
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 14px;
+  padding: 18px 32px;
+  background: var(--gold); color: var(--teal);
+  font-size: 12px; letter-spacing: 0.22em; font-weight: 700;
+  text-transform: uppercase; border-radius: 999px;
+  border: 0; cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+.btn-primary:hover { transform: translateY(-2px); background: var(--gold-soft); }
+.btn-outline {
+  display: inline-flex; align-items: center; gap: 14px;
+  padding: 18px 32px;
+  background: transparent; color: inherit;
+  font-size: 12px; letter-spacing: 0.22em; font-weight: 700;
+  text-transform: uppercase; border-radius: 999px;
+  border: 1px solid currentColor; cursor: pointer;
+}
+
+/* ====== Footer ====== */
+.footer {
+  background: var(--teal); color: var(--cream);
+  padding: 110px 0 40px;
+  border-top: 1px solid var(--line-cream);
+}
+.footer .ftop {
+  display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 48px;
+  margin-bottom: 96px;
+}
+.footer .f-brand {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(48px, 5vw, 84px);
+  font-weight: 600; letter-spacing: -0.04em; line-height: 0.95;
+}
+.footer .f-brand em { font-style: italic; color: var(--gold-soft); font-weight: 500; }
+.footer .f-brand-sub {
+  margin-top: 18px; font-size: 13.5px; opacity: 0.7;
+  line-height: 1.65; max-width: 360px;
+}
+.footer h4 {
+  font-family: "Inter", sans-serif;
+  font-size: 10.5px; letter-spacing: 0.32em; text-transform: uppercase;
+  font-weight: 700; opacity: 0.55; margin-bottom: 22px;
+}
+.footer .f-col ul { list-style: none; padding: 0; margin: 0; }
+.footer .f-col li {
+  padding: 6px 0; font-size: 13.5px;
+  opacity: 0.85; cursor: pointer;
+  transition: color 0.2s, opacity 0.2s;
+}
+.footer .f-col li:hover { color: var(--gold-soft); opacity: 1; }
+.footer .f-contact-row {
+  display: flex; flex-direction: column; gap: 4px;
+  margin-bottom: 18px;
+  font-size: 13.5px;
+}
+.footer .f-contact-row span { opacity: 0.55; font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; }
+
+.footer .fbottom {
+  display: flex; justify-content: space-between; align-items: center;
+  border-top: 1px solid var(--line-cream);
+  padding-top: 24px;
+  font-size: 11.5px; letter-spacing: 0.16em; text-transform: uppercase;
+  font-weight: 600; opacity: 0.55;
+}
+.footer .fbottom .socials { display: flex; gap: 24px; }
+
+/* ====== About page ====== */
+.about-hero {
+  padding: 200px 0 100px;
+}
+.about-hero h1 {
+  font-size: clamp(56px, 8vw, 140px);
+  letter-spacing: -0.04em; line-height: 0.94;
+  max-width: 1100px;
+}
+.about-hero h1 em { font-style: italic; color: var(--gold); font-weight: 500; }
+.about-hero .a-sub {
+  margin-top: 48px;
+  display: grid; grid-template-columns: 200px 1fr 1fr; gap: 64px;
+  align-items: start;
+}
+.about-hero .a-sub .a-tag {
+  font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase;
+  font-weight: 700; color: var(--gold); padding-top: 8px;
+}
+.about-hero .a-sub p { font-size: 15px; line-height: 1.75; opacity: 0.85; }
+.about-hero .a-sub p:first-of-type { font-size: 17px; line-height: 1.65; }
+
+.founder {
+  display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px;
+  align-items: center;
+}
+.founder-image {
+  aspect-ratio: 4 / 5;
+  background: var(--stone);
+  position: relative; overflow: hidden;
+  border-radius: 2px;
+}
+.founder-meta { font-size: 10.5px; letter-spacing: 0.28em; text-transform: uppercase; font-weight: 700; color: var(--gold); margin-bottom: 16px; }
+.founder h2 { font-size: clamp(40px, 4.5vw, 64px); margin-bottom: 28px; }
+.founder h2 em { font-style: italic; color: var(--gold); font-weight: 500; }
+.founder p { font-size: 15px; line-height: 1.75; opacity: 0.85; margin-bottom: 18px; }
+.founder .quote {
+  margin-top: 32px;
+  padding: 28px 32px;
+  background: var(--cream);
+  border-left: 2px solid var(--gold);
+  font-family: "Playfair Display", serif;
+  font-size: 22px; font-style: italic; line-height: 1.35;
+  font-weight: 500;
+}
+.founder .quote::before { content: "“"; font-size: 48px; color: var(--gold); line-height: 0; vertical-align: -16px; margin-right: 4px; }
+
+.timeline { display: flex; flex-direction: column; gap: 0; border-top: 1px solid var(--line-cream); }
+.timeline-row {
+  display: grid; grid-template-columns: 200px 1fr 2fr; gap: 48px;
+  padding: 36px 0; align-items: baseline;
+  border-bottom: 1px solid var(--line-cream);
+}
+.timeline-row .t-year {
+  font-family: "Playfair Display", serif;
+  font-size: 36px; font-weight: 500; letter-spacing: -0.01em;
+}
+.timeline-row .t-year em { font-style: italic; color: var(--gold-soft); }
+.timeline-row .t-name {
+  font-family: "Playfair Display", serif; font-size: 22px; font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.timeline-row .t-desc { font-size: 14px; line-height: 1.6; opacity: 0.78; max-width: 540px; }
+
+/* ====== Projects page ====== */
+.projects-hero {
+  padding: 200px 0 80px;
+}
+.projects-hero h1 {
+  font-size: clamp(64px, 9vw, 160px);
+  line-height: 0.92; letter-spacing: -0.045em;
+}
+.projects-hero h1 em { font-style: italic; color: var(--gold); font-weight: 500; }
+.projects-hero .ph-meta {
+  margin-top: 40px;
+  display: flex; justify-content: space-between; align-items: end;
+  padding-top: 24px; border-top: 1px solid var(--line);
+}
+.projects-hero .ph-desc { max-width: 380px; font-size: 14px; line-height: 1.7; opacity: 0.78; }
+
+.filters {
+  display: flex; gap: 8px; flex-wrap: wrap;
+  margin-bottom: 56px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.filter {
+  padding: 9px 18px;
+  font-size: 11.5px; letter-spacing: 0.2em; font-weight: 700;
+  text-transform: uppercase;
+  border: 1px solid var(--line); background: transparent;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: inherit;
+}
+.filter:hover { border-color: var(--ink); }
+.filter.active { background: var(--teal); color: var(--cream); border-color: var(--teal); }
+.filter .count { opacity: 0.55; font-size: 9px; margin-left: 8px; }
+
+.projects-list {
+  display: grid; grid-template-columns: repeat(12, 1fr); gap: 32px 24px;
+}
+.projects-list .project-card.size-l { grid-column: span 7; }
+.projects-list .project-card.size-m { grid-column: span 5; }
+.projects-list .project-card.size-s { grid-column: span 4; }
+.projects-list .project-card.size-w { grid-column: span 8; }
+.projects-list .project-card.size-n { grid-column: span 6; }
+
+/* ====== Service detail page ====== */
+.services-page .service-row {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 64px;
+  padding: 100px 0; align-items: center;
+  border-bottom: 1px solid var(--line);
+}
+.services-page .service-row.flip { direction: rtl; }
+.services-page .service-row.flip > * { direction: ltr; }
+.services-page .service-image {
+  aspect-ratio: 5 / 4;
+  background: var(--stone);
+  position: relative; overflow: hidden;
+}
+.services-page .service-image .ph {
+  position: absolute; inset: 0;
+}
+.services-page .service-content .num {
+  font-family: "Playfair Display", serif; font-style: italic;
+  color: var(--gold); font-size: 14px;
+  margin-bottom: 16px;
+}
+.services-page .service-content h2 {
+  font-size: clamp(40px, 4.6vw, 64px); margin-bottom: 28px;
+}
+.services-page .service-content h2 em { font-style: italic; color: var(--gold); font-weight: 500; }
+.services-page .service-content p { font-size: 15px; line-height: 1.75; opacity: 0.85; margin-bottom: 24px; }
+.services-page .service-content .bullets {
+  margin-top: 28px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 14px 24px;
+}
+.services-page .service-content .bullets li {
+  list-style: none; padding-left: 22px; position: relative;
+  font-size: 13.5px; line-height: 1.5;
+}
+.services-page .service-content .bullets li::before {
+  content: ""; position: absolute; left: 0; top: 7px;
+  width: 10px; height: 1px; background: var(--gold);
+}
+
+/* ====== Cafe page ====== */
+.cafe-hero {
+  padding: 200px 0 100px;
+  text-align: center;
+}
+.cafe-hero .eyebrow { color: var(--gold-soft); }
+.cafe-hero h1 {
+  font-size: clamp(64px, 9vw, 160px);
+  letter-spacing: -0.04em; line-height: 0.95;
+  margin-top: 20px;
+}
+.cafe-hero h1 em { font-style: italic; color: var(--gold-soft); font-weight: 500; }
+.cafe-hero p {
+  max-width: 560px; margin: 36px auto 0;
+  font-size: 15px; line-height: 1.75; opacity: 0.78;
+}
+
+.cafe-grid {
+  display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px;
+  margin: 80px 0;
+}
+.cafe-grid .cg { aspect-ratio: 4 / 5; background: var(--stone); position: relative; overflow: hidden; }
+.cafe-grid .cg.tall { grid-row: span 2; aspect-ratio: 4 / 10; }
+
+.menu {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+  margin-top: 64px;
+}
+.menu-col h3 {
+  font-size: 24px; padding-bottom: 14px; border-bottom: 1px solid var(--line);
+  margin-bottom: 18px;
+}
+.menu-col h3 em { font-style: italic; color: var(--gold); font-weight: 500; }
+.menu-item {
+  display: grid; grid-template-columns: 1fr auto;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+.menu-item .mi-name { font-family: "Playfair Display", serif; font-size: 18px; font-weight: 600; }
+.menu-item .mi-desc { font-size: 12.5px; opacity: 0.65; margin-top: 4px; }
+.menu-item .mi-price { font-family: "Playfair Display", serif; font-size: 18px; color: var(--gold); font-style: italic; font-weight: 500; }
+
+/* ====== Contact page ====== */
+.contact-hero {
+  padding: 200px 0 60px;
+}
+.contact-hero h1 {
+  font-size: clamp(72px, 10vw, 200px);
+  line-height: 0.9; letter-spacing: -0.05em;
+}
+.contact-hero h1 em { font-style: italic; color: var(--gold); font-weight: 500; }
+
+.contact-grid {
+  display: grid; grid-template-columns: 1.2fr 1fr; gap: 96px;
+  padding-bottom: 120px;
+}
+.contact-form .field {
+  display: flex; flex-direction: column; margin-bottom: 28px;
+}
+.contact-form label {
+  font-size: 10.5px; letter-spacing: 0.28em; text-transform: uppercase;
+  font-weight: 700; opacity: 0.6; margin-bottom: 10px;
+}
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  background: transparent;
+  border: 0; border-bottom: 1px solid var(--line);
+  padding: 12px 0; font-size: 16px;
+  font-family: inherit; color: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus { border-bottom-color: var(--gold); }
+.contact-form .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+
+.contact-info .ci-block {
+  margin-bottom: 44px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+}
+.contact-info .ci-l {
+  font-size: 10.5px; letter-spacing: 0.28em; text-transform: uppercase;
+  font-weight: 700; color: var(--gold); margin-bottom: 14px;
+}
+.contact-info .ci-v {
+  font-family: "Playfair Display", serif; font-size: 26px; font-weight: 600;
+  letter-spacing: -0.01em; line-height: 1.3;
+}
+.contact-info .ci-v em { font-style: italic; color: var(--gold); }
+.contact-info .ci-d { font-size: 13.5px; opacity: 0.7; margin-top: 6px; }
+
+/* ====== Blog page ====== */
+.blog-hero {
+  padding: 200px 0 80px;
+}
+.blog-hero h1 {
+  font-size: clamp(64px, 9vw, 160px);
+  letter-spacing: -0.04em; line-height: 0.92;
+}
+.blog-hero h1 em { font-style: italic; color: var(--gold); font-weight: 500; }
+
+.blog-featured {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 48px;
+  padding: 24px 0 96px;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+}
+.blog-featured .bf-image {
+  aspect-ratio: 4 / 3;
+  background: var(--stone);
+  position: relative; overflow: hidden;
+}
+.blog-featured .bf-content { display: flex; flex-direction: column; justify-content: center; }
+.blog-featured .bf-meta {
+  font-size: 10.5px; letter-spacing: 0.28em; text-transform: uppercase;
+  font-weight: 700; opacity: 0.6; margin-bottom: 20px;
+}
+.blog-featured .bf-meta b { color: var(--gold); font-weight: 700; margin-right: 14px; }
+.blog-featured h2 {
+  font-size: clamp(36px, 4.4vw, 56px); margin-bottom: 22px;
+}
+.blog-featured h2 em { font-style: italic; color: var(--gold); font-weight: 500; }
+.blog-featured .bf-excerpt { font-size: 15px; line-height: 1.7; opacity: 0.78; max-width: 520px; }
+
+.blog-list {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px;
+  padding-top: 80px;
+}
+.blog-card {
+  cursor: pointer;
+}
+.blog-card .bc-image {
+  aspect-ratio: 4 / 3;
+  background: var(--stone);
+  position: relative; overflow: hidden;
+  margin-bottom: 20px;
+}
+.blog-card .bc-meta {
+  font-size: 10.5px; letter-spacing: 0.26em; text-transform: uppercase;
+  font-weight: 700; opacity: 0.6; margin-bottom: 12px;
+}
+.blog-card .bc-meta b { color: var(--gold); margin-right: 10px; }
+.blog-card h3 {
+  font-size: 22px; font-weight: 600; letter-spacing: -0.01em;
+}
+
+/* ====== Page transition ====== */
+.page-enter {
+  animation: pageEnter 0.6s ease;
+}
+@keyframes pageEnter {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* fade-in scroll reveal */
+.reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.9s ease, transform 0.9s cubic-bezier(.2,.6,.2,1); }
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+/* ====== Tweaks panel customizations ====== */
+.tweaks-host { font-family: "Inter", sans-serif; }
+
+/* ====== Responsive ====== */
+@media (max-width: 980px) {
+  .nav { padding: 16px 24px; }
+  .nav.scrolled { padding: 12px 24px; }
+  .wrap, .wrap-wide { padding: 0 24px; }
+  .hero { grid-template-columns: 1fr; padding: 130px 24px 60px; gap: 24px; min-height: auto; }
+  .hero-right { height: 320px; min-height: 320px; }
+  .hero-scroll { display: none; }
+  .section { padding: 90px 0; }
+  .section-head { grid-template-columns: 1fr; gap: 24px; margin-bottom: 56px; }
+  .discipline { grid-template-columns: 50px 1fr; gap: 16px; padding: 28px 0; }
+  .discipline .d-desc, .discipline .d-arrow { display: none; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .projects-list { grid-template-columns: 1fr; }
+  .projects-list .project-card { grid-column: span 1 !important; }
+  .ventures { grid-template-columns: 1fr 1fr; }
+  .stats { grid-template-columns: 1fr 1fr; }
+  .footer .ftop { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .founder { grid-template-columns: 1fr; gap: 40px; }
+  .contact-grid { grid-template-columns: 1fr; gap: 56px; }
+  .menu { grid-template-columns: 1fr; gap: 40px; }
+  .blog-featured, .blog-list { grid-template-columns: 1fr; }
+  .nav-links { display: none; }
+}
+</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="root"></div>
+<script>
+/* eslint-disable */
+/* Lukas Concept — site copy in TR + EN */
+
+const COPY = {
+  tr: {
+    nav: {
+      home: "Anasayfa",
+      about: "Hakkımızda",
+      services: "Hizmetler",
+      projects: "Projeler",
+      cafe: "Cafe & Restoran",
+      blog: "Bülten",
+      contact: "İletişim",
+      cta: "Teklif Al",
+    },
+    hero: {
+      meta1: "EST · 2008",
+      meta2: "BODRUM · MUĞLA",
+      meta3: "İÇ MİMARLIK · MOBİLYA · İNŞAAT",
+      title1: "Lukas",
+      title2: "Concept",
+      tagline: "Concept Studio · Bodrum",
+      desc: "Temelde tecrübe, zirvede Lukas. İç mimarlıktan inşaata, mobilya işçiliğinden cafe işletmesine — tasarımdan uygulamaya tek elden, kalıcı yaşam kültürü.",
+      featured: "Seçili Proje",
+      featuredName: "Villa Maris",
+      featuredCat: "Yalıkavak · 2025",
+      scroll: "Aşağı kaydır",
+    },
+    manifesto: {
+      eyebrow: "Manifesto",
+      num: "01",
+      heading: "Temelde tecrübe, zirvede Lukas.",
+      body: "Lukas Concept, Gökhan Altınoluk'un vizyonu, sektördeki köklü tecrübesi ve estetik anlayışıyla hayata geçti. Yapının temelindeki mühendislik gücünü, iç mekânlardaki kusursuz mobilya işçiliği ve vizyoner işletme dinamikleriyle birleştiriyoruz. Tasarımdan uygulamaya kadar her aşamada sınırları zorluyor, disiplinler arası gücümüzle sadece mekânlar değil, kalıcı ve prestijli yaşam kültürleri inşa ediyoruz.",
+      m1l: "Kurucu", m1v: "Gökhan Altınoluk",
+      m2l: "Disiplin", m2v: "5 iş kolu",
+      m3l: "Yıl", m3v: "17+ yıl tecrübe",
+    },
+    disciplines: {
+      eyebrow: "Disiplinler",
+      num: "02",
+      heading: "Tek bir vizyon,",
+      heading2: "beş ayrı uzmanlık.",
+      desc: "Birbirinden bağımsız görünen alanlar, Lukas Concept çatısı altında tek elden, tek imza ile birleşir. Tasarım, üretim, inşaat ve işletme — aynı kalite eşiği.",
+      list: [
+        { n: "01", name: "İç Mimarlık", em: "& Tasarım", desc: "Konsept geliştirmeden 3D görselleştirmeye, malzeme seçiminden detay çizimine — mekânın ruhunu kuruyoruz." },
+        { n: "02", name: "Mobilya", em: "Atölyesi", desc: "Mutfak, TV ünitesi, giyinme odası ve özel üretim mobilya. Kendi atölyemizde, ölçüye göre, milimetrik hassasiyetle." },
+        { n: "03", name: "Müteahhitlik", em: "& İnşaat", desc: "Anahtar teslim projeler, tadilat ve renovasyon. Statikten ince işçiliğe — sahada ekibimizle birlikte." },
+        { n: "04", name: "Cafe", em: "& Restoran", desc: "Mekân işletmeciliği ve gastronomi danışmanlığı. Kendi konseptimizi yarattığımız işletme deneyimi." },
+        { n: "05", name: "BodrumPool", em: "Havuz", desc: "Mediterranean'ın imzası: tasarım havuzları, peyzaj entegrasyonu ve bakım. Lukas iştiraki." },
+      ],
+      detail: "Keşfet",
+    },
+    projects: {
+      eyebrow: "Seçilmiş İşler",
+      num: "03",
+      heading: "Tamamlanan",
+      heading2: "imzalı projeler.",
+      desc: "Konuttan otele, restorandan villaya — her biri tek elden tasarlanmış, kurulmuş ve teslim edilmiş.",
+      cta: "Tüm projeleri gör",
+    },
+    stats: {
+      eyebrow: "Rakamlar",
+      list: [
+        { num: "17", em: "+", l: "Yıllık tecrübe", d: "2008'den beri sahada" },
+        { num: "240", em: "+", l: "Tamamlanan proje", d: "Konut, ticari, otel" },
+        { num: "5", em: "", l: "İş kolu", d: "Tek çatı, tek imza" },
+        { num: "98", em: "%", l: "Müşteri memnuniyeti", d: "Bağımsız anket, 2024" },
+      ],
+    },
+    ventures: {
+      eyebrow: "Markalarımız",
+      num: "04",
+      heading: "Lukas",
+      heading2: "iştirakleri.",
+      desc: "Tek vizyon, beş ayrı marka. Her biri kendi alanında öncü.",
+      list: [
+        { tag: "Studio", num: "01", name: "Lukas", em: "Mimarlık", desc: "Konsept tasarım, iç mimari ve görselleştirme stüdyosu." },
+        { tag: "Workshop", num: "02", name: "Lukas", em: "Mobilya", desc: "Ölçüye özel mutfak, giyinme odası ve TV ünitesi atölyesi." },
+        { tag: "Construction", num: "03", name: "Lukas", em: "Yapı", desc: "Anahtar teslim inşaat, tadilat ve yapı denetimi." },
+        { tag: "Hospitality", num: "04", name: "Lukas", em: "Cafe", desc: "Mekân işletmesi, gastronomi danışmanlığı ve kavramsal tasarım." },
+        { tag: "Pool & Garden", num: "05", name: "Bodrum", em: "Pool", desc: "Akdeniz havuzları, peyzaj ve dış mekân kompozisyonu.", pool: true },
+      ],
+    },
+    cta: {
+      eyebrow: "Bir sonraki proje",
+      heading: "Mekânınızı",
+      heading2: "yeniden tanımlayalım.",
+      sub: "Bir konsept, bir villa, bir restoran ya da tek bir mutfak. Ölçek fark etmez — tek elden, tek imza.",
+      btn: "Görüşme talep et",
+      btn2: "Portfolyo'yu indir",
+    },
+    footer: {
+      brand: "Lukas",
+      brandEm: "Concept",
+      sub: "İç mimarlık, mobilya, inşaat, hospitality ve havuz tasarımı — tek bir çatı altında, tek bir imza.",
+      h1: "Disiplinler", h2: "Şirket", h3: "İletişim",
+      address: "Türkbükü Mah. Ferman Sok. No: 12 / Bodrum, Muğla",
+      phone: "+90 252 000 00 00",
+      email: "info@lukasconcept.com",
+      rights: "© 2026 Lukas Concept · Tüm hakları saklıdır",
+      city: "Bodrum · Muğla · Türkiye",
+      socials: ["Instagram", "Behance", "Pinterest", "LinkedIn"],
+    },
+    // ----- About page -----
+    aboutPage: {
+      eyebrow: "Hakkımızda",
+      h1Pre: "Bir vizyonun",
+      h1Em: "temelleri.",
+      tag: "2008'den beri",
+      p1: "Lukas Concept, Gökhan Altınoluk'un vizyonu, sektördeki köklü tecrübesi ve estetik anlayışıyla hayata geçti. Yapının temelindeki mühendislik gücünü, iç mekânlardaki kusursuz mobilya işçiliği ve vizyoner işletme dinamikleriyle birleştiriyoruz.",
+      p2: "Tasarımdan uygulamaya kadar her aşamada sınırları zorluyor, disiplinler arası gücümüzle sadece mekânlar değil, kalıcı ve prestijli yaşam kültürleri inşa ediyoruz. Bugün; iç mimarlık, mobilya atölyesi, müteahhitlik, hospitality ve havuz tasarımı olmak üzere beş ayrı kolda hizmet veriyoruz.",
+      founderTag: "Kurucu",
+      founderName: "Gökhan",
+      founderNameEm: " Altınoluk",
+      founderRole: "Founder & Concept Director",
+      founderP1: "Mimari ve iç mimarlık eğitiminin ardından Bodrum'a yerleşen Gökhan Altınoluk, 2008 yılında ilk atölyesini kurarak Lukas Concept'in temellerini attı. 17 yılı aşkın süredir konut, ticari ve hospitality projelerinde tasarım, üretim ve uygulamayı tek elden yürütüyor.",
+      founderP2: "Felsefesi basit: \"Her detay bir karar, her karar bir imza.\" Bu yaklaşım, Lukas Concept'i bugün Ege'nin saygın tasarım–uygulama ofislerinden biri haline getirdi.",
+      founderQuote: "Mekân, içinde yaşandıkça kazanan tek değerdir. Bizim işimiz, o değerin temelini atmak.",
+      timelineEyebrow: "Yol haritası",
+      timelineHead: "On yedi yıllık",
+      timelineHeadEm: " süreklilik.",
+      timeline: [
+        { year: "2008", name: "İlk atölye", desc: "Gökhan Altınoluk, Bodrum Türkbükü'nde mobilya atölyesini kurar. Konuttan başlayan üretim odaklı dönem." },
+        { year: "2012", name: "İç mimarlık stüdyosu", desc: "Stüdyo, mobilya odaklı atölyeden konsept tasarım stüdyosuna evrilir. İlk villa projeleri tamamlanır." },
+        { year: "2016", name: "Müteahhitlik", desc: "İnşaat ekibi kurulur. Anahtar teslim villa, otel ve ticari proje uygulamaları başlar." },
+        { year: "2019", name: "Lukas Cafe", desc: "Türkbükü merkezde ilk hospitality projesi. Kendi mekânımız, kendi konseptimiz." },
+        { year: "2022", name: "BodrumPool", desc: "Havuz tasarım ve uygulama markası kurulur. Akdeniz dilinde özel üretim peyzaj havuzları." },
+        { year: "2025", name: "Concept çatısı", desc: "Beş ayrı disiplin, Lukas Concept tek çatısı altında konumlandırılır. Bugün geldiğimiz yer." },
+      ],
+    },
+    // ----- Services page -----
+    servicesPage: {
+      eyebrow: "Hizmetler",
+      h1Pre: "Ne",
+      h1Em: " yapıyoruz.",
+      list: [
+        {
+          num: "01", name: "İç Mimarlık", em: " & Tasarım",
+          p1: "Konutunuzun, ofisinizin ya da ticari mekânınızın karakterini ortaya çıkarıyoruz. Konsept tasarımdan 3D görselleştirmeye, malzeme paletinden detay çizimine — her aşama tek elden.",
+          p2: "Hızlı moda akımları yerine, on yıl sonra da güncel kalacak bir tasarım dili kuruyoruz. Klasik Akdeniz disiplini ile çağdaş malzemeler buluştuğunda ortaya zamansız bir mekân çıkıyor.",
+          bullets: ["Konsept ve mood board", "3D görselleştirme", "Detaylı uygulama projeleri", "Malzeme ve mobilya seçimi", "Aydınlatma tasarımı", "Renk ve doku paleti"],
+        },
+        {
+          num: "02", name: "Mobilya", em: " Atölyesi",
+          p1: "Mutfak, TV ünitesi, giyinme odası ve özel üretim mobilya — kendi atölyemizde, ölçüye göre, milimetrik hassasiyetle üretiyoruz. Lake, ahşap kaplama, taş ve cam ile çalışıyoruz.",
+          p2: "Atölyemizde aynı anda yedi farklı proje üretilebiliyor. Her parça, montaj öncesi son kontrole girmeden teslim edilmiyor. 5 yıl üretim garantisi.",
+          bullets: ["Özel tasarım mutfaklar", "Giyinme odaları", "TV üniteleri & kütüphaneler", "Banyo dolapları", "Yatak odası takımları", "Ticari mekân donanımı"],
+        },
+        {
+          num: "03", name: "Müteahhitlik", em: " & İnşaat",
+          p1: "Anahtar teslim villa, butik otel ve ticari proje uygulamaları. Kazıdan teslim anahtarına kadar tüm süreci ekibimizle yürütüyoruz. Statik proje denetimi ve yapı ruhsatı dahil.",
+          p2: "Sahadaki ustabaşımız, ofisteki mimarımızla aynı dili konuşuyor. Bu, tasarımdan kâğıttan çıkıp gerçek hayata indiğinde kaybolmamasını sağlıyor.",
+          bullets: ["Anahtar teslim konut", "Otel & butik konaklama", "Restoran & cafe yapımı", "Tadilat & renovasyon", "Yapı denetimi", "Peyzaj ve dış mekân"],
+        },
+        {
+          num: "04", name: "Cafe", em: " & Restoran",
+          p1: "Türkbükü merkezinde, kendi konseptimizle yarattığımız Lukas Cafe. Tasarım, mutfak ekibi, servis standartları ve dijital varlık — bütünleşik bir hospitality deneyimi.",
+          p2: "Kendi mekânımızı işletmek, aynı standardı dışarıdaki müşterilerimize sunabilmemiz için bir laboratuvar görevi görüyor. Konsept geliştirme ve operasyon danışmanlığı veriyoruz.",
+          bullets: ["Mekân konsepti ve markası", "Mutfak ve menü kurgusu", "Operasyon kurulumu", "Personel eğitimi", "Dijital varlık & rezervasyon", "Sezonluk yenileme"],
+        },
+        {
+          num: "05", name: "Bodrum", em: "Pool",
+          p1: "Lukas iştiraki olarak kurduğumuz BodrumPool, Akdeniz dilinde özel üretim peyzaj havuzları yapıyor. İnfinity, doğal taş kaplı ya da modern beton — her havuz, bulunduğu arsanın kompozisyonuna göre özel tasarlanır.",
+          p2: "Tasarım, uygulama ve sezonluk bakım tek elden. 2022'den beri Bodrum ve Çeşme'de 38 villa havuzu teslim ettik.",
+          bullets: ["İnfinity edge havuzlar", "Doğal taş kaplama", "Çocuk havuzu kombinleri", "Aydınlatma ve filtreleme", "Peyzaj entegrasyonu", "Sezonluk bakım anlaşmaları"],
+        },
+      ],
+    },
+    projectsPage: {
+      eyebrow: "Portfolyo",
+      h1Pre: "Yapılmış",
+      h1Em: " işler.",
+      desc: "Konuttan ticariye, butik otelden cafe'ye — son üç yılda teslim edilen seçili projeler.",
+      filters: ["Tümü", "İç Mimarlık", "Mobilya", "İnşaat", "Hospitality", "Havuz"],
+    },
+    cafePage: {
+      eyebrow: "Lukas Cafe & Restoran",
+      h1Pre: "Türkbükü'nün",
+      h1Em: " sakin köşesi.",
+      desc: "Lukas Concept'in kendi mekânı. Sabah kahvaltısından akşam mum ışığına kadar — gün boyu açık, Akdeniz mutfağı, Bodrum'a özgü meze kültürü.",
+      menuEyebrow: "Mevsim Menüsü",
+      menuHeading: "Bu", menuHeadingEm: " mevsim.",
+      menu: {
+        c1: "Başlangıç", c1Em: "lar",
+        c2: "Ana", c2Em: " yemekler",
+        items1: [
+          { n: "Levrek Carpaccio", d: "Kapari, limon zesti, zeytinyağı", p: "₺320" },
+          { n: "Bodrum Mantısı", d: "Yoğurt, tereyağı, kekik", p: "₺240" },
+          { n: "Türkbükü Salatası", d: "Sezon yeşillikleri, beyaz peynir, nar", p: "₺220" },
+          { n: "Ahtapot Izgara", d: "Kömür ızgara, patates, dereotu", p: "₺480" },
+        ],
+        items2: [
+          { n: "Çupra Tuzda", d: "Bütün, ızgara biber, limon", p: "₺780" },
+          { n: "Kuzu Pirzola", d: "Acılı biber püresi, közlenmiş sebze", p: "₺640" },
+          { n: "Vejetaryen Risotto", d: "Mantar, parmesan, beyaz şarap", p: "₺380" },
+          { n: "Tagliatelle Karides", d: "Domates, taze fesleğen, sarımsak", p: "₺440" },
+        ],
+      },
+      reservation: "Rezervasyon",
+      reservationP: "Akşam servisi 19:00 — 24:00 arası. Sezonda rezervasyon zorunludur.",
+    },
+    blogPage: {
+      eyebrow: "Bülten",
+      h1Pre: "Notlar",
+      h1Em: " & yazılar.",
+      featuredCat: "Tasarım",
+      featuredDate: "12 Mayıs 2026",
+      featuredTitle: "Akdeniz",
+      featuredTitleEm: " materyali.",
+      featuredExcerpt: "Doğal taşın, kireç sıvanın ve oksitlenmiş pirincin — son on yılda neden bu kadar geri döndüğünü konuşuyoruz. Bir villa projesinin malzeme paleti üzerinden.",
+      posts: [
+        { cat: "Atölye", date: "Nisan 2026", title: "Bir mutfak nasıl üretilir" },
+        { cat: "Şantiye", date: "Mart 2026", title: "Villa Maris: teslim notları" },
+        { cat: "Hospitality", date: "Şubat 2026", title: "Lukas Cafe — kış menüsü" },
+        { cat: "Tasarım", date: "Şubat 2026", title: "Renk hafızası: krem & teal" },
+        { cat: "BodrumPool", date: "Ocak 2026", title: "İnfinity havuzun matematiği" },
+        { cat: "Söyleşi", date: "Ocak 2026", title: "Gökhan Altınoluk ile sohbet" },
+      ],
+    },
+    contactPage: {
+      eyebrow: "İletişim",
+      h1Pre: "Tek bir",
+      h1Em: " telefon.",
+      formNameL: "İsim Soyisim",
+      formEmailL: "E-posta",
+      formPhoneL: "Telefon",
+      formProjectL: "Proje türü",
+      formMessageL: "Mesaj",
+      formSubmit: "Gönder",
+      ci1L: "Stüdyo",
+      ci1V: "Türkbükü", ci1VEm: " Atölye",
+      ci1D: "Türkbükü Mah. Ferman Sok. No: 12 / Bodrum, Muğla",
+      ci2L: "Telefon",
+      ci2V: "+90 252 000 00 00",
+      ci2D: "Pazartesi — Cumartesi · 09:00 — 19:00",
+      ci3L: "E-posta",
+      ci3V: "info@lukasconcept.com",
+      ci3D: "Yeni proje görüşmeleri için: projeler@",
+      ci4L: "Sosyal",
+      projectTypes: ["İç Mimarlık", "Mobilya", "Anahtar teslim inşaat", "Cafe & Restoran", "Havuz / BodrumPool", "Diğer"],
+    },
+  },
+  en: {
+    nav: {
+      home: "Home", about: "About", services: "Services", projects: "Projects",
+      cafe: "Cafe & Dining", blog: "Journal", contact: "Contact", cta: "Request a quote",
+    },
+    hero: {
+      meta1: "EST · 2008", meta2: "BODRUM · TÜRKIYE", meta3: "INTERIORS · FURNITURE · BUILD",
+      title1: "Lukas", title2: "Concept",
+      tagline: "Concept Studio · Bodrum",
+      desc: "Experience at the foundation, Lukas at the summit. Interior architecture, custom joinery, build, hospitality — one signature, end to end.",
+      featured: "Featured project", featuredName: "Villa Maris", featuredCat: "Yalıkavak · 2025",
+      scroll: "Scroll",
+    },
+    manifesto: {
+      eyebrow: "Manifesto", num: "01",
+      heading: "Experience at the foundation, Lukas at the summit.",
+      body: "Lukas Concept was born from the vision, sector experience and aesthetic sensibility of Gökhan Altınoluk. We unite engineering rigour at the foundation with flawless interior joinery and an entrepreneur's eye for operations. From concept to handover, we push the limits at every stage — building not just spaces but enduring, prestigious cultures of living.",
+      m1l: "Founder", m1v: "Gökhan Altınoluk",
+      m2l: "Disciplines", m2v: "5 practices",
+      m3l: "Track record", m3v: "17+ years",
+    },
+    disciplines: {
+      eyebrow: "Practice", num: "02",
+      heading: "One vision,",
+      heading2: "five disciplines.",
+      desc: "Areas that look unrelated converge under one studio and one signature. Design, fabrication, build and operations — held to the same threshold of quality.",
+      list: [
+        { n: "01", name: "Interior", em: " architecture", desc: "Concept through 3D visualisation, materials to construction details — we build the spirit of a space." },
+        { n: "02", name: "Joinery", em: " workshop", desc: "Kitchens, dressing rooms, media walls and bespoke pieces. Made in our own workshop, to the millimetre." },
+        { n: "03", name: "Construction", em: " & build", desc: "Turnkey projects, retrofits and renovations. From structural to fine finish — on site with our own crew." },
+        { n: "04", name: "Cafe", em: " & dining", desc: "Hospitality concept and operations. We run our own venue — and consult on yours." },
+        { n: "05", name: "BodrumPool", em: " pools", desc: "Our Mediterranean signature: bespoke pools, landscape integration and maintenance. A Lukas venture." },
+      ],
+      detail: "Explore",
+    },
+    projects: {
+      eyebrow: "Selected work", num: "03",
+      heading: "Recently",
+      heading2: "completed.",
+      desc: "From residence to hotel, restaurant to villa — each designed, built and delivered by a single studio.",
+      cta: "See all projects",
+    },
+    stats: {
+      eyebrow: "By the numbers",
+      list: [
+        { num: "17", em: "+", l: "Years in practice", d: "On site since 2008" },
+        { num: "240", em: "+", l: "Projects delivered", d: "Residential · commercial · hospitality" },
+        { num: "5", em: "", l: "Disciplines", d: "One roof, one signature" },
+        { num: "98", em: "%", l: "Client satisfaction", d: "Independent survey, 2024" },
+      ],
+    },
+    ventures: {
+      eyebrow: "Our brands", num: "04",
+      heading: "The Lukas",
+      heading2: "ventures.",
+      desc: "One vision, five distinct brands. Each a category leader.",
+      list: [
+        { tag: "Studio", num: "01", name: "Lukas", em: " Architecture", desc: "Concept design, interior architecture and visualisation studio." },
+        { tag: "Workshop", num: "02", name: "Lukas", em: " Joinery", desc: "Bespoke kitchens, dressing rooms and media walls." },
+        { tag: "Construction", num: "03", name: "Lukas", em: " Build", desc: "Turnkey construction, retrofits and project supervision." },
+        { tag: "Hospitality", num: "04", name: "Lukas", em: " Cafe", desc: "Venue operations, gastronomy advisory and concept design." },
+        { tag: "Pool & Garden", num: "05", name: "Bodrum", em: " Pool", desc: "Mediterranean pools, landscape and outdoor composition.", pool: true },
+      ],
+    },
+    cta: {
+      eyebrow: "Your next project",
+      heading: "Let's redefine",
+      heading2: "your space.",
+      sub: "A concept, a villa, a restaurant or a single kitchen. Scale doesn't matter — one studio, one signature.",
+      btn: "Start a conversation",
+      btn2: "Download portfolio",
+    },
+    footer: {
+      brand: "Lukas", brandEm: " Concept",
+      sub: "Interior architecture, joinery, build, hospitality and pool design — under one roof, one signature.",
+      h1: "Practice", h2: "Studio", h3: "Get in touch",
+      address: "Türkbükü Mah. Ferman Sok. No: 12 / Bodrum, Türkiye",
+      phone: "+90 252 000 00 00",
+      email: "info@lukasconcept.com",
+      rights: "© 2026 Lukas Concept · All rights reserved",
+      city: "Bodrum · Muğla · Türkiye",
+      socials: ["Instagram", "Behance", "Pinterest", "LinkedIn"],
+    },
+    aboutPage: {
+      eyebrow: "About",
+      h1Pre: "The foundations",
+      h1Em: " of a vision.",
+      tag: "Since 2008",
+      p1: "Lukas Concept was born from the vision, sector experience and aesthetic sensibility of Gökhan Altınoluk. We unite engineering rigour at the foundation of every project with flawless interior joinery and an entrepreneur's eye for operations.",
+      p2: "From concept to handover we push the limits at every stage, building not just spaces but enduring cultures of living. Today we operate across five practices: interior architecture, joinery, construction, hospitality and pool design.",
+      founderTag: "Founder",
+      founderName: "Gökhan", founderNameEm: " Altınoluk",
+      founderRole: "Founder & Concept Director",
+      founderP1: "After training in architecture and interior design, Gökhan Altınoluk settled in Bodrum and opened his first workshop in 2008, laying the foundations of Lukas Concept. For more than seventeen years he has led design, fabrication and build under one roof.",
+      founderP2: "His philosophy is simple: \"Every detail is a decision, every decision a signature.\" That approach made Lukas Concept one of the Aegean's most respected design–build studios.",
+      founderQuote: "A space is the only thing whose value grows as it is lived in. Our job is to lay that foundation.",
+      timelineEyebrow: "Trajectory",
+      timelineHead: "Seventeen years of",
+      timelineHeadEm: " continuity.",
+      timeline: [
+        { year: "2008", name: "First workshop", desc: "Gökhan Altınoluk opens his joinery workshop in Türkbükü, Bodrum. A production-first chapter, anchored in residential work." },
+        { year: "2012", name: "Interior studio", desc: "The workshop grows into a concept-led interior studio. First villa commissions delivered." },
+        { year: "2016", name: "Build company", desc: "Construction team formed. Turnkey villa, hotel and commercial fit-outs begin." },
+        { year: "2019", name: "Lukas Cafe", desc: "First hospitality venture, opened in central Türkbükü. Our own venue, our own concept." },
+        { year: "2022", name: "BodrumPool", desc: "Pool design and build brand founded — bespoke landscape pools in a Mediterranean language." },
+        { year: "2025", name: "The Concept umbrella", desc: "Five practices are gathered under the Lukas Concept umbrella. Where we stand today." },
+      ],
+    },
+    servicesPage: {
+      eyebrow: "Services",
+      h1Pre: "What",
+      h1Em: " we do.",
+      list: [
+        { num: "01", name: "Interior", em: " architecture",
+          p1: "We draw out the character of homes, offices and hospitality venues. From concept and 3D visualisation to materials and construction details — a single studio sees it through.",
+          p2: "Rather than chase fashion, we set a design language that will still feel current in ten years. Classic Mediterranean discipline paired with contemporary materials yields spaces that age well.",
+          bullets: ["Concept & mood boards", "3D visualisation", "Construction drawings", "Material & furniture selection", "Lighting design", "Colour & texture palette"] },
+        { num: "02", name: "Joinery", em: " workshop",
+          p1: "Kitchens, media walls, dressing rooms and bespoke pieces — fabricated in our own workshop, to the millimetre. We work in lacquer, veneer, stone and glass.",
+          p2: "Up to seven projects run in parallel through the workshop. Every piece passes a final QA before installation. Five-year fabrication warranty.",
+          bullets: ["Bespoke kitchens", "Dressing rooms", "Media walls & libraries", "Vanity units", "Bedroom suites", "Commercial fit-out joinery"] },
+        { num: "03", name: "Construction", em: " & build",
+          p1: "Turnkey villa, boutique hotel and commercial projects. From excavation to handover, our crew runs the site. Structural supervision and permitting included.",
+          p2: "Our site foreman speaks the same language as our studio architect. That continuity keeps the design intact as it leaves the page.",
+          bullets: ["Turnkey residential", "Hotel & boutique stays", "Restaurant & cafe build", "Retrofit & renovation", "Construction supervision", "Landscape & outdoor"] },
+        { num: "04", name: "Cafe", em: " & dining",
+          p1: "Lukas Cafe sits at the heart of Türkbükü — our own venue, our own concept. Interiors, kitchen team, service standards and digital presence as one integrated hospitality experience.",
+          p2: "Running our own venue is a laboratory: it lets us hold outside clients to the same standard. We offer concept and operations advisory.",
+          bullets: ["Venue concept & brand", "Kitchen & menu", "Operations setup", "Staff training", "Digital presence & booking", "Seasonal refresh"] },
+        { num: "05", name: "Bodrum", em: "Pool",
+          p1: "Founded as a Lukas venture, BodrumPool builds Mediterranean landscape pools. Infinity, natural-stone clad or contemporary concrete — each pool is composed to its site.",
+          p2: "Design, build and seasonal maintenance under one roof. Since 2022 we have delivered 38 villa pools across Bodrum and Çeşme.",
+          bullets: ["Infinity edge pools", "Natural stone cladding", "Kids' pool combinations", "Lighting & filtration", "Landscape integration", "Seasonal maintenance"] },
+      ],
+    },
+    projectsPage: {
+      eyebrow: "Portfolio",
+      h1Pre: "Selected",
+      h1Em: " projects.",
+      desc: "From residence to commercial, boutique hotel to cafe — selected work delivered in the past three years.",
+      filters: ["All", "Interiors", "Joinery", "Build", "Hospitality", "Pools"],
+    },
+    cafePage: {
+      eyebrow: "Lukas Cafe & Dining",
+      h1Pre: "The quiet corner",
+      h1Em: " of Türkbükü.",
+      desc: "Lukas Concept's own venue. From morning coffee to candle-lit dinners — open all day, Mediterranean kitchen, Bodrum-rooted meze culture.",
+      menuEyebrow: "Seasonal Menu",
+      menuHeading: "This", menuHeadingEm: " season.",
+      menu: {
+        c1: "Starter", c1Em: "s",
+        c2: "Main", c2Em: " plates",
+        items1: [
+          { n: "Sea Bass Carpaccio", d: "Capers, lemon zest, olive oil", p: "₺320" },
+          { n: "Bodrum Mantı", d: "Yoghurt, brown butter, oregano", p: "₺240" },
+          { n: "Türkbükü Salad", d: "Seasonal greens, white cheese, pomegranate", p: "₺220" },
+          { n: "Grilled Octopus", d: "Charcoal, potato, dill", p: "₺480" },
+        ],
+        items2: [
+          { n: "Salt-Baked Sea Bream", d: "Whole, grilled peppers, lemon", p: "₺780" },
+          { n: "Lamb Chops", d: "Pepper purée, fire-roasted vegetables", p: "₺640" },
+          { n: "Vegetarian Risotto", d: "Mushroom, parmesan, white wine", p: "₺380" },
+          { n: "Tagliatelle Prawn", d: "Tomato, basil, garlic", p: "₺440" },
+        ],
+      },
+      reservation: "Reservations",
+      reservationP: "Evening service 19:00 — 24:00. Reservation required in season.",
+    },
+    blogPage: {
+      eyebrow: "Journal",
+      h1Pre: "Notes",
+      h1Em: " & writing.",
+      featuredCat: "Design",
+      featuredDate: "12 May 2026",
+      featuredTitle: "Mediterranean",
+      featuredTitleEm: " materiality.",
+      featuredExcerpt: "Natural stone, lime plaster and oxidised brass — why they have come back so forcefully in the last decade. Read through a villa's material palette.",
+      posts: [
+        { cat: "Workshop", date: "April 2026", title: "How a kitchen gets built" },
+        { cat: "Site", date: "March 2026", title: "Villa Maris: handover notes" },
+        { cat: "Hospitality", date: "February 2026", title: "Lukas Cafe — winter menu" },
+        { cat: "Design", date: "February 2026", title: "Memory of colour: cream & teal" },
+        { cat: "BodrumPool", date: "January 2026", title: "The maths of an infinity pool" },
+        { cat: "Conversation", date: "January 2026", title: "A talk with Gökhan Altınoluk" },
+      ],
+    },
+    contactPage: {
+      eyebrow: "Contact",
+      h1Pre: "One",
+      h1Em: " phone call.",
+      formNameL: "Full name",
+      formEmailL: "Email",
+      formPhoneL: "Phone",
+      formProjectL: "Project type",
+      formMessageL: "Message",
+      formSubmit: "Send",
+      ci1L: "Studio",
+      ci1V: "Türkbükü", ci1VEm: " workshop",
+      ci1D: "Türkbükü Mah. Ferman Sok. No: 12 / Bodrum, Türkiye",
+      ci2L: "Telephone",
+      ci2V: "+90 252 000 00 00",
+      ci2D: "Monday — Saturday · 09:00 — 19:00",
+      ci3L: "Email",
+      ci3V: "info@lukasconcept.com",
+      ci3D: "New project enquiries: projects@",
+      ci4L: "Social",
+      projectTypes: ["Interior architecture", "Joinery", "Turnkey build", "Cafe & restaurant", "Pool / BodrumPool", "Other"],
+    },
+  },
+};
+
+const PROJECTS = [
+  { id: 1, name: "Villa Maris",      em: "",        cat: "Interiors",   catTr: "İç Mimarlık", loc: "Yalıkavak · 2025",     img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80&auto=format&fit=crop", color: "#2c4140", size: "size-l" },
+  { id: 2, name: "Lukas",            em: "Cafe",    cat: "Hospitality", catTr: "Hospitality", loc: "Türkbükü · 2024",      img: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=80&auto=format&fit=crop", color: "#2a2725", size: "size-m" },
+  { id: 3, name: "Sade",             em: "Mutfak",  cat: "Joinery",     catTr: "Mobilya",     loc: "Bitez · 2025",         img: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=80&auto=format&fit=crop", color: "#cfc6b3", size: "size-s" },
+  { id: 4, name: "Pelagos",          em: "Hotel",   cat: "Build",       catTr: "İnşaat",      loc: "Gümüşlük · 2025",      img: "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1200&q=80&auto=format&fit=crop", color: "#293a3a", size: "size-w" },
+  { id: 5, name: "Casa",             em: "Onyx",    cat: "Pools",       catTr: "Havuz",       loc: "Türkbükü · 2024",      img: "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1200&q=80&auto=format&fit=crop", color: "#7fbfc8", size: "size-s" },
+  { id: 6, name: "Apt.",             em: "Sera",    cat: "Interiors",   catTr: "İç Mimarlık", loc: "Beşiktaş · 2024",      img: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1200&q=80&auto=format&fit=crop", color: "#b7a98a", size: "size-n" },
+  { id: 7, name: "Marina",           em: "House",   cat: "Build",       catTr: "İnşaat",      loc: "Yalıkavak · 2023",     img: "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=1200&q=80&auto=format&fit=crop", color: "#1f3a3a", size: "size-n" },
+  { id: 8, name: "Kava",             em: "Restoran",cat: "Hospitality", catTr: "Hospitality", loc: "Türkbükü · 2024",      img: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=80&auto=format&fit=crop", color: "#3b2e22", size: "size-l" },
+  { id: 9, name: "Villa",            em: "Alaçatı", cat: "Pools",       catTr: "Havuz",       loc: "Çeşme · 2024",         img: "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=1200&q=80&auto=format&fit=crop", color: "#6e9aa3", size: "size-m" },
+  { id: 10,name: "Atelier",          em: "Loft",    cat: "Joinery",     catTr: "Mobilya",     loc: "Cihangir · 2023",      img: "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=1200&q=80&auto=format&fit=crop", color: "#8f7a5e", size: "size-s" },
+];
+
+window.LK_COPY = COPY;
+window.LK_PROJECTS = PROJECTS;
+
+</script>
+<script type="text/babel">
+
+// tweaks-panel.jsx
+// Reusable Tweaks shell + form-control helpers.
+//
+// Owns the host protocol (listens for __activate_edit_mode / __deactivate_edit_mode,
+// posts __edit_mode_available / __edit_mode_set_keys / __edit_mode_dismissed) so
+// individual prototypes don't re-roll it. Ships a consistent set of controls so you
+// don't hand-draw <input type="range">, segmented radios, steppers, etc.
+//
+// Usage (in an HTML file that loads React + Babel):
+//
+//   const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+//     "primaryColor": "#D97757",
+//     "palette": ["#D97757", "#29261b", "#f6f4ef"],
+//     "fontSize": 16,
+//     "density": "regular",
+//     "dark": false
+//   }/*EDITMODE-END*/;
+//
+//   function App() {
+//     const [t, setTweak] = useTweaks(TWEAK_DEFAULTS);
+//     return (
+//       <div style={{ fontSize: t.fontSize, color: t.primaryColor }}>
+//         Hello
+//         <TweaksPanel>
+//           <TweakSection label="Typography" />
+//           <TweakSlider label="Font size" value={t.fontSize} min={10} max={32} unit="px"
+//                        onChange={(v) => setTweak('fontSize', v)} />
+//           <TweakRadio  label="Density" value={t.density}
+//                        options={['compact', 'regular', 'comfy']}
+//                        onChange={(v) => setTweak('density', v)} />
+//           <TweakSection label="Theme" />
+//           <TweakColor  label="Primary" value={t.primaryColor}
+//                        options={['#D97757', '#2A6FDB', '#1F8A5B', '#7A5AE0']}
+//                        onChange={(v) => setTweak('primaryColor', v)} />
+//           <TweakColor  label="Palette" value={t.palette}
+//                        options={[['#D97757', '#29261b', '#f6f4ef'],
+//                                  ['#475569', '#0f172a', '#f1f5f9']]}
+//                        onChange={(v) => setTweak('palette', v)} />
+//           <TweakToggle label="Dark mode" value={t.dark}
+//                        onChange={(v) => setTweak('dark', v)} />
+//         </TweaksPanel>
+//       </div>
+//     );
+//   }
+//
+// ─────────────────────────────────────────────────────────────────────────────
+
+const __TWEAKS_STYLE = `
+  .twk-panel{position:fixed;right:16px;bottom:16px;z-index:2147483646;width:280px;
+    max-height:calc(100vh - 32px);display:flex;flex-direction:column;
+    transform:scale(var(--dc-inv-zoom,1));transform-origin:bottom right;
+    background:rgba(250,249,247,.78);color:#29261b;
+    -webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);
+    border:.5px solid rgba(255,255,255,.6);border-radius:14px;
+    box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 12px 40px rgba(0,0,0,.18);
+    font:11.5px/1.4 ui-sans-serif,system-ui,-apple-system,sans-serif;overflow:hidden}
+  .twk-hd{display:flex;align-items:center;justify-content:space-between;
+    padding:10px 8px 10px 14px;cursor:move;user-select:none}
+  .twk-hd b{font-size:12px;font-weight:600;letter-spacing:.01em}
+  .twk-x{appearance:none;border:0;background:transparent;color:rgba(41,38,27,.55);
+    width:22px;height:22px;border-radius:6px;cursor:default;font-size:13px;line-height:1}
+  .twk-x:hover{background:rgba(0,0,0,.06);color:#29261b}
+  .twk-body{padding:2px 14px 14px;display:flex;flex-direction:column;gap:10px;
+    overflow-y:auto;overflow-x:hidden;min-height:0;
+    scrollbar-width:thin;scrollbar-color:rgba(0,0,0,.15) transparent}
+  .twk-body::-webkit-scrollbar{width:8px}
+  .twk-body::-webkit-scrollbar-track{background:transparent;margin:2px}
+  .twk-body::-webkit-scrollbar-thumb{background:rgba(0,0,0,.15);border-radius:4px;
+    border:2px solid transparent;background-clip:content-box}
+  .twk-body::-webkit-scrollbar-thumb:hover{background:rgba(0,0,0,.25);
+    border:2px solid transparent;background-clip:content-box}
+  .twk-row{display:flex;flex-direction:column;gap:5px}
+  .twk-row-h{flex-direction:row;align-items:center;justify-content:space-between;gap:10px}
+  .twk-lbl{display:flex;justify-content:space-between;align-items:baseline;
+    color:rgba(41,38,27,.72)}
+  .twk-lbl>span:first-child{font-weight:500}
+  .twk-val{color:rgba(41,38,27,.5);font-variant-numeric:tabular-nums}
+
+  .twk-sect{font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+    color:rgba(41,38,27,.45);padding:10px 0 0}
+  .twk-sect:first-child{padding-top:0}
+
+  .twk-field{appearance:none;box-sizing:border-box;width:100%;min-width:0;height:26px;padding:0 8px;
+    border:.5px solid rgba(0,0,0,.1);border-radius:7px;
+    background:rgba(255,255,255,.6);color:inherit;font:inherit;outline:none}
+  .twk-field:focus{border-color:rgba(0,0,0,.25);background:rgba(255,255,255,.85)}
+  select.twk-field{padding-right:22px;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'><path fill='rgba(0,0,0,.5)' d='M0 0h10L5 6z'/></svg>");
+    background-repeat:no-repeat;background-position:right 8px center}
+
+  .twk-slider{appearance:none;-webkit-appearance:none;width:100%;height:4px;margin:6px 0;
+    border-radius:999px;background:rgba(0,0,0,.12);outline:none}
+  .twk-slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;
+    width:14px;height:14px;border-radius:50%;background:#fff;
+    border:.5px solid rgba(0,0,0,.12);box-shadow:0 1px 3px rgba(0,0,0,.2);cursor:default}
+  .twk-slider::-moz-range-thumb{width:14px;height:14px;border-radius:50%;
+    background:#fff;border:.5px solid rgba(0,0,0,.12);box-shadow:0 1px 3px rgba(0,0,0,.2);cursor:default}
+
+  .twk-seg{position:relative;display:flex;padding:2px;border-radius:8px;
+    background:rgba(0,0,0,.06);user-select:none}
+  .twk-seg-thumb{position:absolute;top:2px;bottom:2px;border-radius:6px;
+    background:rgba(255,255,255,.9);box-shadow:0 1px 2px rgba(0,0,0,.12);
+    transition:left .15s cubic-bezier(.3,.7,.4,1),width .15s}
+  .twk-seg.dragging .twk-seg-thumb{transition:none}
+  .twk-seg button{appearance:none;position:relative;z-index:1;flex:1;border:0;
+    background:transparent;color:inherit;font:inherit;font-weight:500;min-height:22px;
+    border-radius:6px;cursor:default;padding:4px 6px;line-height:1.2;
+    overflow-wrap:anywhere}
+
+  .twk-toggle{position:relative;width:32px;height:18px;border:0;border-radius:999px;
+    background:rgba(0,0,0,.15);transition:background .15s;cursor:default;padding:0}
+  .twk-toggle[data-on="1"]{background:#34c759}
+  .twk-toggle i{position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;
+    background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .15s}
+  .twk-toggle[data-on="1"] i{transform:translateX(14px)}
+
+  .twk-num{display:flex;align-items:center;box-sizing:border-box;min-width:0;height:26px;padding:0 0 0 8px;
+    border:.5px solid rgba(0,0,0,.1);border-radius:7px;background:rgba(255,255,255,.6)}
+  .twk-num-lbl{font-weight:500;color:rgba(41,38,27,.6);cursor:ew-resize;
+    user-select:none;padding-right:8px}
+  .twk-num input{flex:1;min-width:0;height:100%;border:0;background:transparent;
+    font:inherit;font-variant-numeric:tabular-nums;text-align:right;padding:0 8px 0 0;
+    outline:none;color:inherit;-moz-appearance:textfield}
+  .twk-num input::-webkit-inner-spin-button,.twk-num input::-webkit-outer-spin-button{
+    -webkit-appearance:none;margin:0}
+  .twk-num-unit{padding-right:8px;color:rgba(41,38,27,.45)}
+
+  .twk-btn{appearance:none;height:26px;padding:0 12px;border:0;border-radius:7px;
+    background:rgba(0,0,0,.78);color:#fff;font:inherit;font-weight:500;cursor:default}
+  .twk-btn:hover{background:rgba(0,0,0,.88)}
+  .twk-btn.secondary{background:rgba(0,0,0,.06);color:inherit}
+  .twk-btn.secondary:hover{background:rgba(0,0,0,.1)}
+
+  .twk-swatch{appearance:none;-webkit-appearance:none;width:56px;height:22px;
+    border:.5px solid rgba(0,0,0,.1);border-radius:6px;padding:0;cursor:default;
+    background:transparent;flex-shrink:0}
+  .twk-swatch::-webkit-color-swatch-wrapper{padding:0}
+  .twk-swatch::-webkit-color-swatch{border:0;border-radius:5.5px}
+  .twk-swatch::-moz-color-swatch{border:0;border-radius:5.5px}
+
+  .twk-chips{display:flex;gap:6px}
+  .twk-chip{position:relative;appearance:none;flex:1;min-width:0;height:46px;
+    padding:0;border:0;border-radius:6px;overflow:hidden;cursor:default;
+    box-shadow:0 0 0 .5px rgba(0,0,0,.12),0 1px 2px rgba(0,0,0,.06);
+    transition:transform .12s cubic-bezier(.3,.7,.4,1),box-shadow .12s}
+  .twk-chip:hover{transform:translateY(-1px);
+    box-shadow:0 0 0 .5px rgba(0,0,0,.18),0 4px 10px rgba(0,0,0,.12)}
+  .twk-chip[data-on="1"]{box-shadow:0 0 0 1.5px rgba(0,0,0,.85),
+    0 2px 6px rgba(0,0,0,.15)}
+  .twk-chip>span{position:absolute;top:0;bottom:0;right:0;width:34%;
+    display:flex;flex-direction:column;box-shadow:-1px 0 0 rgba(0,0,0,.1)}
+  .twk-chip>span>i{flex:1;box-shadow:0 -1px 0 rgba(0,0,0,.1)}
+  .twk-chip>span>i:first-child{box-shadow:none}
+  .twk-chip svg{position:absolute;top:6px;left:6px;width:13px;height:13px;
+    filter:drop-shadow(0 1px 1px rgba(0,0,0,.3))}
+`;
+
+// ── useTweaks ───────────────────────────────────────────────────────────────
+// Single source of truth for tweak values. setTweak persists via the host
+// (__edit_mode_set_keys → host rewrites the EDITMODE block on disk).
+function useTweaks(defaults) {
+  const [values, setValues] = React.useState(defaults);
+  // Accepts either setTweak('key', value) or setTweak({ key: value, ... }) so a
+  // useState-style call doesn't write a "[object Object]" key into the persisted
+  // JSON block.
+  const setTweak = React.useCallback((keyOrEdits, val) => {
+    const edits = typeof keyOrEdits === 'object' && keyOrEdits !== null
+      ? keyOrEdits : { [keyOrEdits]: val };
+    setValues((prev) => ({ ...prev, ...edits }));
+    window.parent.postMessage({ type: '__edit_mode_set_keys', edits }, '*');
+    // Same-window signal so in-page listeners (deck-stage rail thumbnails)
+    // can react — the parent message only reaches the host, not peers.
+    window.dispatchEvent(new CustomEvent('tweakchange', { detail: edits }));
+  }, []);
+  return [values, setTweak];
+}
+
+// ── TweaksPanel ─────────────────────────────────────────────────────────────
+// Floating shell. Registers the protocol listener BEFORE announcing
+// availability — if the announce ran first, the host's activate could land
+// before our handler exists and the toolbar toggle would silently no-op.
+// The close button posts __edit_mode_dismissed so the host's toolbar toggle
+// flips off in lockstep; the host echoes __deactivate_edit_mode back which
+// is what actually hides the panel.
+function TweaksPanel({ title = 'Tweaks', noDeckControls = false, children }) {
+  const [open, setOpen] = React.useState(false);
+  const dragRef = React.useRef(null);
+  // Auto-inject a rail toggle when a <deck-stage> is on the page. The
+  // toggle drives the deck's per-viewer _railVisible via window message;
+  // state is mirrored from the same localStorage key the deck reads so
+  // the control reflects reality across reloads. The mechanism is the
+  // message — authors who want custom placement can post it directly
+  // and pass noDeckControls to suppress this one.
+  const hasDeckStage = React.useMemo(
+    () => typeof document !== 'undefined' && !!document.querySelector('deck-stage'),
+    [],
+  );
+  // deck-stage enables its rail in connectedCallback, but this panel can
+  // mount before that element has upgraded. The initial read catches the
+  // common case; the listener covers mounting first. (Older deck-stage.js
+  // copies still wait for the host's __omelette_rail_enabled postMessage —
+  // same listener handles those.)
+  const [railEnabled, setRailEnabled] = React.useState(
+    () => hasDeckStage && !!document.querySelector('deck-stage')?._railEnabled,
+  );
+  React.useEffect(() => {
+    if (!hasDeckStage || railEnabled) return undefined;
+    const onMsg = (e) => {
+      if (e.data && e.data.type === '__omelette_rail_enabled') setRailEnabled(true);
+    };
+    window.addEventListener('message', onMsg);
+    return () => window.removeEventListener('message', onMsg);
+  }, [hasDeckStage, railEnabled]);
+  const [railVisible, setRailVisible] = React.useState(() => {
+    try { return localStorage.getItem('deck-stage.railVisible') !== '0'; } catch (e) { return true; }
+  });
+  const toggleRail = (on) => {
+    setRailVisible(on);
+    window.postMessage({ type: '__deck_rail_visible', on }, '*');
+  };
+  const offsetRef = React.useRef({ x: 16, y: 16 });
+  const PAD = 16;
+
+  const clampToViewport = React.useCallback(() => {
+    const panel = dragRef.current;
+    if (!panel) return;
+    const w = panel.offsetWidth, h = panel.offsetHeight;
+    const maxRight = Math.max(PAD, window.innerWidth - w - PAD);
+    const maxBottom = Math.max(PAD, window.innerHeight - h - PAD);
+    offsetRef.current = {
+      x: Math.min(maxRight, Math.max(PAD, offsetRef.current.x)),
+      y: Math.min(maxBottom, Math.max(PAD, offsetRef.current.y)),
+    };
+    panel.style.right = offsetRef.current.x + 'px';
+    panel.style.bottom = offsetRef.current.y + 'px';
+  }, []);
+
+  React.useEffect(() => {
+    if (!open) return;
+    clampToViewport();
+    if (typeof ResizeObserver === 'undefined') {
+      window.addEventListener('resize', clampToViewport);
+      return () => window.removeEventListener('resize', clampToViewport);
+    }
+    const ro = new ResizeObserver(clampToViewport);
+    ro.observe(document.documentElement);
+    return () => ro.disconnect();
+  }, [open, clampToViewport]);
+
+  React.useEffect(() => {
+    const onMsg = (e) => {
+      const t = e?.data?.type;
+      if (t === '__activate_edit_mode') setOpen(true);
+      else if (t === '__deactivate_edit_mode') setOpen(false);
+    };
+    window.addEventListener('message', onMsg);
+    window.parent.postMessage({ type: '__edit_mode_available' }, '*');
+    return () => window.removeEventListener('message', onMsg);
+  }, []);
+
+  const dismiss = () => {
+    setOpen(false);
+    window.parent.postMessage({ type: '__edit_mode_dismissed' }, '*');
+  };
+
+  const onDragStart = (e) => {
+    const panel = dragRef.current;
+    if (!panel) return;
+    const r = panel.getBoundingClientRect();
+    const sx = e.clientX, sy = e.clientY;
+    const startRight = window.innerWidth - r.right;
+    const startBottom = window.innerHeight - r.bottom;
+    const move = (ev) => {
+      offsetRef.current = {
+        x: startRight - (ev.clientX - sx),
+        y: startBottom - (ev.clientY - sy),
+      };
+      clampToViewport();
+    };
+    const up = () => {
+      window.removeEventListener('mousemove', move);
+      window.removeEventListener('mouseup', up);
+    };
+    window.addEventListener('mousemove', move);
+    window.addEventListener('mouseup', up);
+  };
+
+  if (!open) return null;
+  return (
+    <>
+      <style>{__TWEAKS_STYLE}</style>
+      <div ref={dragRef} className="twk-panel" data-noncommentable=""
+           style={{ right: offsetRef.current.x, bottom: offsetRef.current.y }}>
+        <div className="twk-hd" onMouseDown={onDragStart}>
+          <b>{title}</b>
+          <button className="twk-x" aria-label="Close tweaks"
+                  onMouseDown={(e) => e.stopPropagation()}
+                  onClick={dismiss}>✕</button>
+        </div>
+        <div className="twk-body">
+          {children}
+          {hasDeckStage && railEnabled && !noDeckControls && (
+            <TweakSection label="Deck">
+              <TweakToggle label="Thumbnail rail" value={railVisible} onChange={toggleRail} />
+            </TweakSection>
+          )}
+        </div>
+      </div>
+    </>
+  );
+}
+
+// ── Layout helpers ──────────────────────────────────────────────────────────
+
+function TweakSection({ label, children }) {
+  return (
+    <>
+      <div className="twk-sect">{label}</div>
+      {children}
+    </>
+  );
+}
+
+function TweakRow({ label, value, children, inline = false }) {
+  return (
+    <div className={inline ? 'twk-row twk-row-h' : 'twk-row'}>
+      <div className="twk-lbl">
+        <span>{label}</span>
+        {value != null && <span className="twk-val">{value}</span>}
+      </div>
+      {children}
+    </div>
+  );
+}
+
+// ── Controls ────────────────────────────────────────────────────────────────
+
+function TweakSlider({ label, value, min = 0, max = 100, step = 1, unit = '', onChange }) {
+  return (
+    <TweakRow label={label} value={`${value}${unit}`}>
+      <input type="range" className="twk-slider" min={min} max={max} step={step}
+             value={value} onChange={(e) => onChange(Number(e.target.value))} />
+    </TweakRow>
+  );
+}
+
+function TweakToggle({ label, value, onChange }) {
+  return (
+    <div className="twk-row twk-row-h">
+      <div className="twk-lbl"><span>{label}</span></div>
+      <button type="button" className="twk-toggle" data-on={value ? '1' : '0'}
+              role="switch" aria-checked={!!value}
+              onClick={() => onChange(!value)}><i /></button>
+    </div>
+  );
+}
+
+function TweakRadio({ label, value, options, onChange }) {
+  const trackRef = React.useRef(null);
+  const [dragging, setDragging] = React.useState(false);
+  // The active value is read by pointer-move handlers attached for the lifetime
+  // of a drag — ref it so a stale closure doesn't fire onChange for every move.
+  const valueRef = React.useRef(value);
+  valueRef.current = value;
+
+  // Segments wrap mid-word once per-segment width runs out. The track is
+  // ~248px (280 panel − 28 body pad − 4 seg pad), each button loses 12px
+  // to its own padding, and 11.5px system-ui averages ~6.3px/char — so 2
+  // options fit ~16 chars each, 3 fit ~10. Past that (or >3 options), fall
+  // back to a dropdown rather than wrap.
+  const labelLen = (o) => String(typeof o === 'object' ? o.label : o).length;
+  const maxLen = options.reduce((m, o) => Math.max(m, labelLen(o)), 0);
+  const fitsAsSegments = maxLen <= ({ 2: 16, 3: 10 }[options.length] ?? 0);
+  if (!fitsAsSegments) {
+    // <select> emits strings — map back to the original option value so the
+    // fallback stays type-preserving (numbers, booleans) like the segment path.
+    const resolve = (s) => {
+      const m = options.find((o) => String(typeof o === 'object' ? o.value : o) === s);
+      return m === undefined ? s : typeof m === 'object' ? m.value : m;
+    };
+    return <TweakSelect label={label} value={value} options={options}
+                        onChange={(s) => onChange(resolve(s))} />;
+  }
+  const opts = options.map((o) => (typeof o === 'object' ? o : { value: o, label: o }));
+  const idx = Math.max(0, opts.findIndex((o) => o.value === value));
+  const n = opts.length;
+
+  const segAt = (clientX) => {
+    const r = trackRef.current.getBoundingClientRect();
+    const inner = r.width - 4;
+    const i = Math.floor(((clientX - r.left - 2) / inner) * n);
+    return opts[Math.max(0, Math.min(n - 1, i))].value;
+  };
+
+  const onPointerDown = (e) => {
+    setDragging(true);
+    const v0 = segAt(e.clientX);
+    if (v0 !== valueRef.current) onChange(v0);
+    const move = (ev) => {
+      if (!trackRef.current) return;
+      const v = segAt(ev.clientX);
+      if (v !== valueRef.current) onChange(v);
+    };
+    const up = () => {
+      setDragging(false);
+      window.removeEventListener('pointermove', move);
+      window.removeEventListener('pointerup', up);
+    };
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', up);
+  };
+
+  return (
+    <TweakRow label={label}>
+      <div ref={trackRef} role="radiogroup" onPointerDown={onPointerDown}
+           className={dragging ? 'twk-seg dragging' : 'twk-seg'}>
+        <div className="twk-seg-thumb"
+             style={{ left: `calc(2px + ${idx} * (100% - 4px) / ${n})`,
+                      width: `calc((100% - 4px) / ${n})` }} />
+        {opts.map((o) => (
+          <button key={o.value} type="button" role="radio" aria-checked={o.value === value}>
+            {o.label}
+          </button>
+        ))}
+      </div>
+    </TweakRow>
+  );
+}
+
+function TweakSelect({ label, value, options, onChange }) {
+  return (
+    <TweakRow label={label}>
+      <select className="twk-field" value={value} onChange={(e) => onChange(e.target.value)}>
+        {options.map((o) => {
+          const v = typeof o === 'object' ? o.value : o;
+          const l = typeof o === 'object' ? o.label : o;
+          return <option key={v} value={v}>{l}</option>;
+        })}
+      </select>
+    </TweakRow>
+  );
+}
+
+function TweakText({ label, value, placeholder, onChange }) {
+  return (
+    <TweakRow label={label}>
+      <input className="twk-field" type="text" value={value} placeholder={placeholder}
+             onChange={(e) => onChange(e.target.value)} />
+    </TweakRow>
+  );
+}
+
+function TweakNumber({ label, value, min, max, step = 1, unit = '', onChange }) {
+  const clamp = (n) => {
+    if (min != null && n < min) return min;
+    if (max != null && n > max) return max;
+    return n;
+  };
+  const startRef = React.useRef({ x: 0, val: 0 });
+  const onScrubStart = (e) => {
+    e.preventDefault();
+    startRef.current = { x: e.clientX, val: value };
+    const decimals = (String(step).split('.')[1] || '').length;
+    const move = (ev) => {
+      const dx = ev.clientX - startRef.current.x;
+      const raw = startRef.current.val + dx * step;
+      const snapped = Math.round(raw / step) * step;
+      onChange(clamp(Number(snapped.toFixed(decimals))));
+    };
+    const up = () => {
+      window.removeEventListener('pointermove', move);
+      window.removeEventListener('pointerup', up);
+    };
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', up);
+  };
+  return (
+    <div className="twk-num">
+      <span className="twk-num-lbl" onPointerDown={onScrubStart}>{label}</span>
+      <input type="number" value={value} min={min} max={max} step={step}
+             onChange={(e) => onChange(clamp(Number(e.target.value)))} />
+      {unit && <span className="twk-num-unit">{unit}</span>}
+    </div>
+  );
+}
+
+// Relative-luminance contrast pick — checkmarks drawn over a swatch need to
+// read on both #111 and #fafafa without per-option configuration. Hex input
+// only (#rgb / #rrggbb); named or rgb()/hsl() colors fall through to "light".
+function __twkIsLight(hex) {
+  const h = String(hex).replace('#', '');
+  const x = h.length === 3 ? h.replace(/./g, (c) => c + c) : h.padEnd(6, '0');
+  const n = parseInt(x.slice(0, 6), 16);
+  if (Number.isNaN(n)) return true;
+  const r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
+  return r * 299 + g * 587 + b * 114 > 148000;
+}
+
+const __TwkCheck = ({ light }) => (
+  <svg viewBox="0 0 14 14" aria-hidden="true">
+    <path d="M3 7.2 5.8 10 11 4.2" fill="none" strokeWidth="2.2"
+          strokeLinecap="round" strokeLinejoin="round"
+          stroke={light ? 'rgba(0,0,0,.78)' : '#fff'} />
+  </svg>
+);
+
+// TweakColor — curated color/palette picker. Each option is either a single
+// hex string or an array of 1-5 hex strings; the card adapts — a lone color
+// renders solid, a palette renders colors[0] as the hero (left ~2/3) with the
+// rest stacked in a sharp column on the right. onChange emits the
+// option in the shape it was passed (string stays string, array stays array).
+// Without options it falls back to the native color input for back-compat.
+function TweakColor({ label, value, options, onChange }) {
+  if (!options || !options.length) {
+    return (
+      <div className="twk-row twk-row-h">
+        <div className="twk-lbl"><span>{label}</span></div>
+        <input type="color" className="twk-swatch" value={value}
+               onChange={(e) => onChange(e.target.value)} />
+      </div>
+    );
+  }
+  // Native <input type=color> emits lowercase hex per the HTML spec, so
+  // compare case-insensitively. String() guards JSON.stringify(undefined),
+  // which returns the primitive undefined (no .toLowerCase).
+  const key = (o) => String(JSON.stringify(o)).toLowerCase();
+  const cur = key(value);
+  return (
+    <TweakRow label={label}>
+      <div className="twk-chips" role="radiogroup">
+        {options.map((o, i) => {
+          const colors = Array.isArray(o) ? o : [o];
+          const [hero, ...rest] = colors;
+          const sup = rest.slice(0, 4);
+          const on = key(o) === cur;
+          return (
+            <button key={i} type="button" className="twk-chip" role="radio"
+                    aria-checked={on} data-on={on ? '1' : '0'}
+                    aria-label={colors.join(', ')} title={colors.join(' · ')}
+                    style={{ background: hero }}
+                    onClick={() => onChange(o)}>
+              {sup.length > 0 && (
+                <span>
+                  {sup.map((c, j) => <i key={j} style={{ background: c }} />)}
+                </span>
+              )}
+              {on && <__TwkCheck light={__twkIsLight(hero)} />}
+            </button>
+          );
+        })}
+      </div>
+    </TweakRow>
+  );
+}
+
+function TweakButton({ label, onClick, secondary = false }) {
+  return (
+    <button type="button" className={secondary ? 'twk-btn secondary' : 'twk-btn'}
+            onClick={onClick}>{label}</button>
+  );
+}
+
+Object.assign(window, {
+  useTweaks, TweaksPanel, TweakSection, TweakRow,
+  TweakSlider, TweakToggle, TweakRadio, TweakSelect,
+  TweakText, TweakNumber, TweakColor, TweakButton,
+});
+
+</script>
+<script type="text/babel">
+/* eslint-disable */
+/* Lukas Concept — Nav, Footer, Logo, helpers */
+
+const { useState, useEffect, useRef } = React;
+
+function LukasMark({ size = 36 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 36 36" fill="none">
+      <circle cx="18" cy="18" r="17.4" stroke="currentColor" strokeWidth="1.2"/>
+      <circle cx="18" cy="18" r="13" stroke="currentColor" strokeOpacity="0.4" strokeWidth="0.5"/>
+      <text x="18" y="23" textAnchor="middle" fontFamily="Playfair Display, serif"
+        fontStyle="italic" fontSize="16" fontWeight="600" fill="currentColor">L</text>
+    </svg>
+  );
+}
+
+function NavBar({ page, setPage, lang, setLang, theme }) {
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    window.addEventListener('scroll', onScroll);
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+  const t = window.LK_COPY[lang];
+
+  const links = [
+    { id: 'home', l: t.nav.home },
+    { id: 'about', l: t.nav.about },
+    { id: 'services', l: t.nav.services },
+    { id: 'projects', l: t.nav.projects },
+    { id: 'cafe', l: t.nav.cafe },
+    { id: 'blog', l: t.nav.blog },
+  ];
+
+  return (
+    <nav className={`nav ${scrolled ? 'scrolled' : ''} ${theme === 'dark' ? 'dark' : ''}`}>
+      <div className="nav-logo" onClick={() => setPage('home')}>
+        <LukasMark/>
+        <div className="nav-logo-wordmark">
+          <div className="w">LUKAS</div>
+          <div className="s">Concept · Bodrum</div>
+        </div>
+      </div>
+      <div className="nav-links">
+        {links.map(L => (
+          <a key={L.id} className={page === L.id ? 'active' : ''} onClick={() => setPage(L.id)}>{L.l}</a>
+        ))}
+      </div>
+      <div className="nav-right">
+        <div className="lang-switch">
+          <button className={lang === 'tr' ? 'active' : ''} onClick={() => setLang('tr')}>TR</button>
+          <button className={lang === 'en' ? 'active' : ''} onClick={() => setLang('en')}>EN</button>
+        </div>
+        <button className="btn-contact" onClick={() => setPage('contact')}>
+          {t.nav.cta} <span className="arr">→</span>
+        </button>
+      </div>
+    </nav>
+  );
+}
+
+function Footer({ setPage, lang }) {
+  const t = window.LK_COPY[lang].footer;
+  const tn = window.LK_COPY[lang].nav;
+  return (
+    <footer className="footer">
+      <div className="wrap">
+        <div className="ftop">
+          <div className="f-brand-block">
+            <div className="f-brand">{t.brand}<em>{t.brandEm}</em></div>
+            <div className="f-brand-sub">{t.sub}</div>
+          </div>
+          <div className="f-col">
+            <h4>{t.h1}</h4>
+            <ul>
+              <li onClick={() => setPage('services')}>{tn.services}</li>
+              <li onClick={() => setPage('projects')}>{tn.projects}</li>
+              <li onClick={() => setPage('cafe')}>{tn.cafe}</li>
+              <li>BodrumPool</li>
+              <li>Lukas Mobilya</li>
+            </ul>
+          </div>
+          <div className="f-col">
+            <h4>{t.h2}</h4>
+            <ul>
+              <li onClick={() => setPage('about')}>{tn.about}</li>
+              <li onClick={() => setPage('blog')}>{tn.blog}</li>
+              <li onClick={() => setPage('contact')}>{tn.contact}</li>
+              <li>Press kit</li>
+              <li>Careers</li>
+            </ul>
+          </div>
+          <div className="f-col">
+            <h4>{t.h3}</h4>
+            <div className="f-contact-row">
+              <span>Address</span>
+              <div>{t.address}</div>
+            </div>
+            <div className="f-contact-row">
+              <span>Phone</span>
+              <div>{t.phone}</div>
+            </div>
+            <div className="f-contact-row">
+              <span>Email</span>
+              <div>{t.email}</div>
+            </div>
+          </div>
+        </div>
+        <div className="fbottom">
+          <div>{t.rights}</div>
+          <div className="socials">
+            {t.socials.map(s => <span key={s}>{s}</span>)}
+          </div>
+          <div>{t.city}</div>
+        </div>
+      </div>
+    </footer>
+  );
+}
+
+// scroll-reveal observer hook
+function useReveal() {
+  useEffect(() => {
+    const els = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('is-visible');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    els.forEach(el => io.observe(el));
+    return () => io.disconnect();
+  });
+}
+
+// parallax — applies translateY based on scroll progress
+function useParallax() {
+  useEffect(() => {
+    const els = Array.from(document.querySelectorAll('[data-parallax]'));
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        els.forEach(el => {
+          const rect = el.getBoundingClientRect();
+          const speed = parseFloat(el.dataset.parallax) || 0.15;
+          const vh = window.innerHeight;
+          const center = rect.top + rect.height / 2;
+          const delta = (center - vh / 2) * speed;
+          el.style.transform = `translate3d(0, ${-delta}px, 0)`;
+        });
+        ticking = false;
+      });
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll);
+    window.addEventListener('resize', onScroll);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
+  });
+}
+
+// SVG architectural placeholder — when image fails
+function ArchPlaceholder({ color = "#0F3D3E", label = "Lukas Concept", seed = 1 }) {
+  // simple geometric architectural composition
+  const r = (n) => ((seed * 9301 + n * 49297) % 233280) / 233280;
+  return (
+    <svg viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice" style={{ width: "100%", height: "100%", display: "block" }}>
+      <rect width="100" height="125" fill={color}/>
+      {/* warm gradient overlay */}
+      <defs>
+        <linearGradient id={`g${seed}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="rgba(255,255,255,0.06)"/>
+          <stop offset="1" stopColor="rgba(0,0,0,0.35)"/>
+        </linearGradient>
+      </defs>
+      {/* horizon line */}
+      <rect y={60 + r(1) * 20} width="100" height="0.2" fill="rgba(251,246,233,0.25)"/>
+      {/* abstract columns */}
+      {Array.from({ length: 5 }).map((_, i) => (
+        <rect key={i} x={10 + i * 18} y={20 + r(i+2) * 35} width={6 + r(i+5) * 2} height={60 + r(i+9) * 30}
+          fill="rgba(251,246,233,0.06)"/>
+      ))}
+      <rect width="100" height="125" fill={`url(#g${seed})`}/>
+    </svg>
+  );
+}
+
+// Brand kit imza motifi — ince sinüs dalgası bölüm ayracı
+function WaveDivider({ tone = "cream" }) {
+  return (
+    <div className={`wave-divider on-${tone}`} aria-hidden="true">
+      <svg viewBox="0 0 1300 30" preserveAspectRatio="none">
+        <path d="M0,15 Q40,3 80,15 T160,15 T240,15 T320,15 T400,15 T480,15 T560,15 T640,15 T720,15 T800,15 T880,15 T960,15 T1040,15 T1120,15 T1200,15 T1280,15"/>
+      </svg>
+    </div>
+  );
+}
+
+// Photo cover: tries image, fades in. Always behind we keep an SVG fallback.
+function PhotoCover({ src, color, seed = 1, label, parallax = 0 }) {
+  const [loaded, setLoaded] = useState(false);
+  const [errored, setErrored] = useState(false);
+  return (
+    <div className="ph" data-parallax={parallax || undefined} style={{ position: "absolute", inset: 0 }}>
+      <ArchPlaceholder color={color} seed={seed} label={label}/>
+      {src && !errored && (
+        <img src={src} alt={label || ""} loading="lazy"
+          onLoad={() => setLoaded(true)}
+          onError={() => setErrored(true)}
+          style={{
+            position: "absolute", inset: 0, width: "100%", height: "100%",
+            objectFit: "cover", opacity: loaded ? 1 : 0,
+            transition: "opacity 0.7s ease",
+          }}/>
+      )}
+    </div>
+  );
+}
+
+Object.assign(window, { NavBar, Footer, LukasMark, useReveal, useParallax, PhotoCover, ArchPlaceholder, WaveDivider });
+
+</script>
+<script type="text/babel">
+/* eslint-disable */
+/* Lukas Concept — Home page */
+
+const { useState: useStateH, useEffect: useEffectH, useRef: useRefH } = React;
+
+function Home({ setPage, lang }) {
+  const t = window.LK_COPY[lang];
+  const P = window.LK_PROJECTS;
+  useReveal(); useParallax();
+
+  return (
+    <main className="page-enter home">
+      {/* ===== Hero ===== */}
+      <section className="hero bg-cream">
+        <div className="hero-left">
+          <div className="hero-meta">
+            <div className="m"><b>◇</b>{t.hero.meta1}</div>
+            <div className="m"><b>◇</b>{t.hero.meta2}</div>
+            <div className="m"><b>◇</b>{t.hero.meta3}</div>
+          </div>
+          <h1 className="hero-title">
+            <span className="row">{t.hero.title1}</span>
+            <span className="row em">{t.hero.title2}.</span>
+          </h1>
+          <div className="hero-sub">
+            <div className="hero-sub-tag">— {t.hero.tagline}</div>
+            <div className="hero-sub-desc">{t.hero.desc}</div>
+          </div>
+        </div>
+        <div className="hero-right">
+          <div className="hero-image" data-parallax="-0.05">
+            <PhotoCover src={P[0].img} color={P[0].color} seed={1} label={P[0].name}/>
+            <div className="hero-image-meta">
+              <div className="ttl">— {t.hero.featuredName}</div>
+              <div>{t.hero.featuredCat}</div>
+            </div>
+          </div>
+        </div>
+        <div className="hero-scroll">
+          <div className="line"></div>
+          {t.hero.scroll}
+        </div>
+      </section>
+
+      <WaveDivider tone="cream"/>
+      {/* ===== Manifesto (teal section) ===== */}
+      <section className="section bg-teal">
+        <div className="wrap">
+          <div className="reveal">
+            <div className="eyebrow"><span className="dot"></span>{t.manifesto.eyebrow} · {t.manifesto.num}</div>
+          </div>
+          <div style={{ height: 32 }}/>
+          <p className="manifesto-quote reveal">
+            <em>{t.manifesto.heading}</em>
+            <br/>
+            <span style={{ fontSize: "0.42em", lineHeight: 1.7, opacity: 0.85, display: "block", marginTop: 32, maxWidth: 920, fontStyle: "normal", color: "var(--cream)", fontWeight: 400 }}>
+              {t.manifesto.body}
+            </span>
+          </p>
+          <div className="manifesto-meta reveal">
+            <div>
+              <div className="m-l">{t.manifesto.m1l}</div>
+              <div className="m-v"><em>{t.manifesto.m1v}</em></div>
+            </div>
+            <div>
+              <div className="m-l">{t.manifesto.m2l}</div>
+              <div className="m-v">{t.manifesto.m2v}</div>
+            </div>
+            <div>
+              <div className="m-l">{t.manifesto.m3l}</div>
+              <div className="m-v">{t.manifesto.m3v}</div>
+            </div>
+          </div>
+        </div>
+        <WaveDivider tone="teal"/>
+      </section>
+
+      {/* ===== Disciplines ===== */}
+      <section className="section bg-cream">
+        <div className="wrap">
+          <div className="section-head reveal">
+            <div>
+              <div className="num">{t.disciplines.num} · {t.disciplines.eyebrow}</div>
+              <h2>
+                {t.disciplines.heading}
+                <br/>
+                <em className="gold" style={{ fontStyle: "italic", color: "var(--gold)", fontWeight: 500 }}>{t.disciplines.heading2}</em>
+              </h2>
+            </div>
+            <div className="head-r">{t.disciplines.desc}</div>
+          </div>
+          <div className="disciplines reveal">
+            {t.disciplines.list.map((d, i) => (
+              <div className="discipline" key={d.n} onClick={() => setPage('services')}>
+                <div className="d-num">— {d.n}</div>
+                <div className="d-name">{d.name}<em>{d.em}</em></div>
+                <div className="d-desc">{d.desc}</div>
+                <div className="d-arrow">
+                  {t.disciplines.detail}
+                  <svg width="40" height="10" viewBox="0 0 40 10"><path d="M0 5 L36 5 M30 1 L36 5 L30 9" stroke="currentColor" fill="none"/></svg>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== Featured projects ===== */}
+      <section className="section bg-sand">
+        <div className="wrap">
+          <div className="section-head reveal">
+            <div>
+              <div className="num">{t.projects.num} · {t.projects.eyebrow}</div>
+              <h2>{t.projects.heading} <em style={{ fontStyle: "italic", color: "var(--gold)", fontWeight: 500 }}>{t.projects.heading2}</em></h2>
+            </div>
+            <div className="head-r">
+              {t.projects.desc}
+              <div style={{ marginTop: 24 }}>
+                <button className="btn-outline" onClick={() => setPage('projects')}>
+                  {t.projects.cta}
+                  <span>→</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div className="projects-grid reveal">
+            {/* large left */}
+            <div className="project-card" style={{ gridColumn: "span 7" }} onClick={() => setPage('projects')}>
+              <div className="pc-image" style={{ aspectRatio: "5 / 4" }}>
+                <PhotoCover src={P[0].img} color={P[0].color} seed={1} parallax={0.06} label={P[0].name}/>
+              </div>
+              <div className="pc-meta">
+                <div>
+                  <div className="pc-name">{P[0].name} <em>{P[0].em}</em></div>
+                  <div className="pc-loc">{P[0].loc}</div>
+                </div>
+                <div className="pc-cat">— {lang==='tr' ? P[0].catTr : P[0].cat}</div>
+              </div>
+            </div>
+            {/* right column with 2 */}
+            <div style={{ gridColumn: "span 5", display: "flex", flexDirection: "column", gap: 32 }}>
+              <div className="project-card" onClick={() => setPage('projects')}>
+                <div className="pc-image" style={{ aspectRatio: "4 / 3" }}>
+                  <PhotoCover src={P[3].img} color={P[3].color} seed={4} parallax={0.05} label={P[3].name}/>
+                </div>
+                <div className="pc-meta">
+                  <div>
+                    <div className="pc-name">{P[3].name} <em>{P[3].em}</em></div>
+                    <div className="pc-loc">{P[3].loc}</div>
+                  </div>
+                  <div className="pc-cat">— {lang==='tr' ? P[3].catTr : P[3].cat}</div>
+                </div>
+              </div>
+              <div className="project-card" onClick={() => setPage('projects')}>
+                <div className="pc-image" style={{ aspectRatio: "4 / 3" }}>
+                  <PhotoCover src={P[1].img} color={P[1].color} seed={2} parallax={0.04} label={P[1].name}/>
+                </div>
+                <div className="pc-meta">
+                  <div>
+                    <div className="pc-name">{P[1].name} <em>{P[1].em}</em></div>
+                    <div className="pc-loc">{P[1].loc}</div>
+                  </div>
+                  <div className="pc-cat">— {lang==='tr' ? P[1].catTr : P[1].cat}</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== Stats ===== */}
+      <section className="bg-cream">
+        <div className="wrap">
+          <div style={{ paddingTop: 100, paddingBottom: 60 }} className="reveal">
+            <div className="eyebrow"><span className="dot"></span>{t.stats.eyebrow}</div>
+          </div>
+          <div className="stats reveal">
+            {t.stats.list.map((s, i) => (
+              <div className="stat" key={i}>
+                <div className="s-num">{s.num}<em className="plus">{s.em}</em></div>
+                <div className="s-l">{s.l}</div>
+                <div className="s-d">{s.d}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== Ventures ===== */}
+      <section className="section bg-cream">
+        <div className="wrap">
+          <div className="section-head reveal">
+            <div>
+              <div className="num">{t.ventures.num} · {t.ventures.eyebrow}</div>
+              <h2>{t.ventures.heading} <em style={{ fontStyle: "italic", color: "var(--gold)", fontWeight: 500 }}>{t.ventures.heading2}</em></h2>
+            </div>
+            <div className="head-r">{t.ventures.desc}</div>
+          </div>
+        </div>
+        <div className="ventures reveal">
+          {t.ventures.list.map((v, i) => (
+            <div key={i} className={`venture ${v.pool ? 'pool' : ''}`}>
+              <div className="v-mark">{v.pool ? "≈" : (i === 0 ? "L" : i === 1 ? "M" : i === 2 ? "Y" : i === 3 ? "C" : "B")}</div>
+              <div className="v-tag">— {v.tag}</div>
+              <div className="v-num">{v.num}</div>
+              <div className="v-name">{v.name}<em>{v.em}</em></div>
+              <div className="v-desc">{v.desc}</div>
+              <div className="v-link">
+                {lang==='tr' ? 'Keşfet' : 'Discover'}
+                <svg width="28" height="8" viewBox="0 0 28 8"><path d="M0 4 L24 4 M20 1 L24 4 L20 7" stroke="currentColor" fill="none"/></svg>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* ===== CTA banner ===== */}
+      <section className="bg-stone">
+        <div className="wrap">
+          <div className="cta reveal">
+            <div className="eyebrow">{t.cta.eyebrow}</div>
+            <div style={{ height: 32 }}/>
+            <h2>{t.cta.heading} <em>{t.cta.heading2}</em></h2>
+            <div className="cta-sub">{t.cta.sub}</div>
+            <div style={{ display: "inline-flex", gap: 16, flexWrap: "wrap", justifyContent: "center" }}>
+              <button className="btn-primary" onClick={() => setPage('contact')}>{t.cta.btn} <span>→</span></button>
+              <button className="btn-outline" style={{ color: "var(--cream)" }}>{t.cta.btn2}</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
+
+window.Home = Home;
+
+</script>
+<script type="text/babel">
+/* eslint-disable */
+/* Lukas Concept — About, Services, Projects, Cafe, Contact, Blog */
+
+function About({ setPage, lang }) {
+  const t = window.LK_COPY[lang].aboutPage;
+  useReveal(); useParallax();
+  return (
+    <main className="page-enter">
+      <section className="about-hero bg-cream">
+        <div className="wrap">
+          <div className="eyebrow reveal"><span className="dot"></span>{t.eyebrow}</div>
+          <div style={{ height: 36 }}/>
+          <h1 className="reveal">{t.h1Pre}<em>{t.h1Em}</em></h1>
+          <div className="a-sub reveal">
+            <div className="a-tag">— {t.tag}</div>
+            <p>{t.p1}</p>
+            <p>{t.p2}</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Founder */}
+      <section className="section bg-sand">
+        <div className="wrap">
+          <div className="founder reveal">
+            <div className="founder-image">
+              <PhotoCover src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=900&q=80&auto=format&fit=crop"
+                color="#3b3530" seed={42} parallax={0.05} label="Founder"/>
+            </div>
+            <div>
+              <div className="founder-meta">— {t.founderTag}</div>
+              <h2>{t.founderName}<em>{t.founderNameEm}</em></h2>
+              <div style={{ fontSize: 12, letterSpacing: "0.28em", textTransform: "uppercase", fontWeight: 700, opacity: 0.6, marginBottom: 32 }}>{t.founderRole}</div>
+              <p>{t.founderP1}</p>
+              <p>{t.founderP2}</p>
+              <div className="quote">{t.founderQuote}</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Timeline */}
+      <section className="section bg-teal">
+        <div className="wrap">
+          <div className="section-head reveal">
+            <div>
+              <div className="num">— {t.timelineEyebrow}</div>
+              <h2 style={{ color: "var(--cream)" }}>{t.timelineHead}<em style={{ fontStyle: "italic", color: "var(--gold-soft)", fontWeight: 500 }}>{t.timelineHeadEm}</em></h2>
+            </div>
+            <div className="head-r" style={{ opacity: 0.7 }}>
+              {lang === 'tr'
+                ? "Bir atölyeden beş ayrı disipline. Süreklilik, en güçlü tasarım kararıdır."
+                : "From a workshop to five disciplines. Continuity is the strongest design decision."}
+            </div>
+          </div>
+          <div className="timeline reveal">
+            {t.timeline.map((row, i) => (
+              <div className="timeline-row" key={i}>
+                <div className="t-year"><em>{row.year}</em></div>
+                <div className="t-name">{row.name}</div>
+                <div className="t-desc">{row.desc}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-cream" style={{ paddingBottom: 80, paddingTop: 100 }}>
+        <div className="wrap">
+          <div className="cta reveal" style={{ padding: "40px 0 80px" }}>
+            <h2 style={{ fontSize: "clamp(40px, 5vw, 80px)" }}>
+              {lang === 'tr' ? "Sıradaki proje" : "Your next project"}<em style={{ fontStyle: "italic", color: "var(--gold)", fontWeight: 500 }}>?</em>
+            </h2>
+            <div style={{ marginTop: 36 }}>
+              <button className="btn-primary" onClick={() => setPage('contact')}>
+                {lang === 'tr' ? "Bizimle çalışın" : "Work with us"} <span>→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
+
+function Services({ setPage, lang }) {
+  const t = window.LK_COPY[lang].servicesPage;
+  useReveal();
+  const images = [
+    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=80&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1200&q=80&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=80&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1200&q=80&auto=format&fit=crop",
+  ];
+  const colors = ["#2c4140", "#cfc6b3", "#293a3a", "#3b2e22", "#7fbfc8"];
+  return (
+    <main className="page-enter services-page">
+      <section className="about-hero bg-cream">
+        <div className="wrap">
+          <div className="eyebrow reveal"><span className="dot"></span>{t.eyebrow}</div>
+          <div style={{ height: 36 }}/>
+          <h1 className="reveal">{t.h1Pre}<em>{t.h1Em}</em></h1>
+        </div>
+      </section>
+      <div className="wrap">
+        {t.list.map((s, i) => (
+          <div className={`service-row reveal ${i % 2 === 1 ? 'flip' : ''}`} key={s.num}>
+            <div className="service-image">
+              <PhotoCover src={images[i]} color={colors[i]} seed={i + 10} label={s.name}/>
+              <div style={{ position: "absolute", top: 18, left: 22, color: "var(--cream)",
+                fontFamily: "Playfair Display, serif", fontStyle: "italic", fontSize: 18,
+                background: "rgba(15,61,62,0.6)", padding: "6px 14px", borderRadius: 999 }}>— {s.num}</div>
+            </div>
+            <div className="service-content">
+              <div className="num">— {s.num} / 05</div>
+              <h2>{s.name}<em>{s.em}</em></h2>
+              <p>{s.p1}</p>
+              <p>{s.p2}</p>
+              <ul className="bullets">
+                {s.bullets.map(b => <li key={b}>{b}</li>)}
+              </ul>
+              <div style={{ marginTop: 32 }}>
+                <button className="btn-outline" onClick={() => setPage('contact')}>
+                  {lang === 'tr' ? "Görüşme talep et" : "Start a conversation"}
+                  <span>→</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </main>
+  );
+}
+
+function Projects({ setPage, lang }) {
+  const t = window.LK_COPY[lang].projectsPage;
+  const P = window.LK_PROJECTS;
+  const [filter, setFilter] = React.useState(0);
+  useReveal(); useParallax();
+  const filtered = filter === 0 ? P : P.filter(p => p.cat === t.filters[filter] || p.catTr === t.filters[filter]);
+  const counts = t.filters.map((_, i) => i === 0 ? P.length : P.filter(p => p.cat === t.filters[i] || p.catTr === t.filters[i]).length);
+  // assign sizes in repeating pattern for visual variety
+  const sizes = ['size-l','size-m','size-s','size-w','size-n','size-n','size-s','size-l','size-m','size-s'];
+  return (
+    <main className="page-enter">
+      <section className="projects-hero bg-cream">
+        <div className="wrap">
+          <div className="eyebrow reveal"><span className="dot"></span>{t.eyebrow}</div>
+          <div style={{ height: 36 }}/>
+          <h1 className="reveal">{t.h1Pre}<em>{t.h1Em}</em></h1>
+          <div className="ph-meta reveal">
+            <div className="ph-desc">{t.desc}</div>
+            <div style={{ fontFamily: "Playfair Display, serif", fontSize: 28, fontStyle: "italic", color: "var(--gold)" }}>
+              — {P.length} {lang === 'tr' ? "proje" : "projects"}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-cream" style={{ paddingBottom: 140 }}>
+        <div className="wrap">
+          <div className="filters reveal">
+            {t.filters.map((f, i) => (
+              <button key={i} className={`filter ${filter === i ? 'active' : ''}`} onClick={() => setFilter(i)}>
+                {f} <span className="count">{String(counts[i]).padStart(2, '0')}</span>
+              </button>
+            ))}
+          </div>
+          <div className="projects-list reveal">
+            {filtered.map((p, idx) => (
+              <div key={p.id} className={`project-card ${sizes[idx % sizes.length]}`}>
+                <div className="pc-image" style={{ aspectRatio: sizes[idx % sizes.length] === 'size-w' ? '16/10' : sizes[idx % sizes.length] === 'size-l' ? '5/4' : '4/5' }}>
+                  <PhotoCover src={p.img} color={p.color} seed={p.id} parallax={0.04} label={p.name}/>
+                  <div style={{ position: "absolute", top: 16, left: 18, color: "var(--cream)",
+                    fontSize: 10.5, letterSpacing: "0.28em", textTransform: "uppercase",
+                    fontWeight: 700, background: "rgba(15,61,62,0.55)", padding: "5px 12px", borderRadius: 999 }}>
+                    {String(p.id).padStart(2,'0')} / {lang === 'tr' ? p.catTr : p.cat}
+                  </div>
+                </div>
+                <div className="pc-meta">
+                  <div>
+                    <div className="pc-name">{p.name} <em>{p.em}</em></div>
+                    <div className="pc-loc">{p.loc}</div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
+
+function Cafe({ setPage, lang }) {
+  const t = window.LK_COPY[lang].cafePage;
+  useReveal(); useParallax();
+  return (
+    <main className="page-enter">
+      <section className="cafe-hero bg-stone">
+        <div className="wrap">
+          <div className="eyebrow reveal" style={{ color: "var(--gold-soft)" }}>
+            <span className="dot" style={{ background: "var(--gold-soft)" }}></span>
+            {t.eyebrow}
+          </div>
+          <h1 className="reveal" style={{ marginTop: 24 }}>{t.h1Pre}<em>{t.h1Em}</em></h1>
+          <p className="reveal">{t.desc}</p>
+        </div>
+      </section>
+
+      <section className="bg-cream" style={{ paddingTop: 60, paddingBottom: 120 }}>
+        <div className="wrap">
+          <div className="cafe-grid reveal">
+            <div className="cg tall">
+              <PhotoCover src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&q=80&auto=format&fit=crop"
+                color="#2a2725" seed={70} parallax={0.05}/>
+            </div>
+            <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+              <div className="cg" style={{ aspectRatio: "4/4" }}>
+                <PhotoCover src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900&q=80&auto=format&fit=crop"
+                  color="#3b2e22" seed={71}/>
+              </div>
+              <div className="cg" style={{ aspectRatio: "4/4" }}>
+                <PhotoCover src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=900&q=80&auto=format&fit=crop"
+                  color="#1f3a3a" seed={72}/>
+              </div>
+            </div>
+            <div className="cg tall">
+              <PhotoCover src="https://images.unsplash.com/photo-1574484184081-afea8a62f9c5?w=900&q=80&auto=format&fit=crop"
+                color="#3b2e22" seed={73} parallax={0.06}/>
+            </div>
+          </div>
+
+          <div className="section-head reveal" style={{ marginTop: 100 }}>
+            <div>
+              <div className="num">— {t.menuEyebrow}</div>
+              <h2>{t.menuHeading}<em style={{ fontStyle: "italic", color: "var(--gold)", fontWeight: 500 }}>{t.menuHeadingEm}</em></h2>
+            </div>
+            <div className="head-r">
+              {lang === 'tr'
+                ? "Mevsim ürünleri ve yerel tedarikçilerimizle her ay yenilenen menü. Tüm fiyatlar KDV dahildir."
+                : "A menu that refreshes monthly with seasonal produce and local suppliers. All prices include VAT."}
+            </div>
+          </div>
+
+          <div className="menu reveal">
+            <div className="menu-col">
+              <h3>— {t.menu.c1}<em>{t.menu.c1Em}</em></h3>
+              {t.menu.items1.map((it, i) => (
+                <div key={i} className="menu-item">
+                  <div>
+                    <div className="mi-name">{it.n}</div>
+                    <div className="mi-desc">{it.d}</div>
+                  </div>
+                  <div className="mi-price">{it.p}</div>
+                </div>
+              ))}
+            </div>
+            <div className="menu-col">
+              <h3>— {t.menu.c2}<em>{t.menu.c2Em}</em></h3>
+              {t.menu.items2.map((it, i) => (
+                <div key={i} className="menu-item">
+                  <div>
+                    <div className="mi-name">{it.n}</div>
+                    <div className="mi-desc">{it.d}</div>
+                  </div>
+                  <div className="mi-price">{it.p}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="reveal" style={{ marginTop: 80, padding: "40px 0", borderTop: "1px solid var(--line)", borderBottom: "1px solid var(--line)", display: "grid", gridTemplateColumns: "1fr 2fr 1fr", gap: 32, alignItems: "center" }}>
+            <div className="eyebrow">— {t.reservation}</div>
+            <div style={{ fontFamily: "Playfair Display, serif", fontSize: 22, fontWeight: 500, fontStyle: "italic" }}>{t.reservationP}</div>
+            <button className="btn-primary" onClick={() => setPage('contact')}>
+              {lang === 'tr' ? "Rezervasyon" : "Reserve"} <span>→</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
+
+function Contact({ setPage, lang }) {
+  const t = window.LK_COPY[lang].contactPage;
+  const [sent, setSent] = React.useState(false);
+  useReveal();
+  return (
+    <main className="page-enter">
+      <section className="contact-hero bg-cream">
+        <div className="wrap">
+          <div className="eyebrow reveal"><span className="dot"></span>{t.eyebrow}</div>
+          <div style={{ height: 36 }}/>
+          <h1 className="reveal">{t.h1Pre}<em>{t.h1Em}</em></h1>
+        </div>
+      </section>
+
+      <section className="bg-cream">
+        <div className="wrap">
+          <div className="contact-grid">
+            <form className="contact-form reveal" onSubmit={(e) => { e.preventDefault(); setSent(true); }}>
+              {!sent && <>
+                <div className="row2">
+                  <div className="field">
+                    <label>{t.formNameL}</label>
+                    <input type="text" required/>
+                  </div>
+                  <div className="field">
+                    <label>{t.formEmailL}</label>
+                    <input type="email" required/>
+                  </div>
+                </div>
+                <div className="row2">
+                  <div className="field">
+                    <label>{t.formPhoneL}</label>
+                    <input type="tel"/>
+                  </div>
+                  <div className="field">
+                    <label>{t.formProjectL}</label>
+                    <select>
+                      {t.projectTypes.map(p => <option key={p}>{p}</option>)}
+                    </select>
+                  </div>
+                </div>
+                <div className="field">
+                  <label>{t.formMessageL}</label>
+                  <textarea rows={5}></textarea>
+                </div>
+                <div style={{ marginTop: 36 }}>
+                  <button className="btn-primary" type="submit">{t.formSubmit} <span>→</span></button>
+                </div>
+              </>}
+              {sent && (
+                <div style={{ padding: "80px 0" }}>
+                  <div className="eyebrow" style={{ color: "var(--gold)" }}>— {lang === 'tr' ? "Mesajınız alındı" : "Message received"}</div>
+                  <h2 style={{ fontSize: "clamp(36px, 4.4vw, 56px)", marginTop: 24 }}>
+                    {lang === 'tr' ? "Teşekkürler" : "Thank you"}<em style={{ fontStyle: "italic", color: "var(--gold)", fontWeight: 500 }}>.</em>
+                  </h2>
+                  <p style={{ marginTop: 18, opacity: 0.8, maxWidth: 480, fontSize: 15, lineHeight: 1.7 }}>
+                    {lang === 'tr'
+                      ? "En geç 24 saat içinde size dönüş yapacağız. Acil görüşmeler için doğrudan +90 252 000 00 00."
+                      : "We will be in touch within 24 hours. For urgent enquiries, call +90 252 000 00 00."}
+                  </p>
+                </div>
+              )}
+            </form>
+
+            <div className="contact-info reveal">
+              <div className="ci-block">
+                <div className="ci-l">— {t.ci1L}</div>
+                <div className="ci-v">{t.ci1V}<em>{t.ci1VEm}</em></div>
+                <div className="ci-d">{t.ci1D}</div>
+              </div>
+              <div className="ci-block">
+                <div className="ci-l">— {t.ci2L}</div>
+                <div className="ci-v">{t.ci2V}</div>
+                <div className="ci-d">{t.ci2D}</div>
+              </div>
+              <div className="ci-block">
+                <div className="ci-l">— {t.ci3L}</div>
+                <div className="ci-v">{t.ci3V}</div>
+                <div className="ci-d">{t.ci3D}</div>
+              </div>
+              <div className="ci-block" style={{ borderBottom: 0 }}>
+                <div className="ci-l">— {t.ci4L}</div>
+                <div style={{ display: "flex", flexDirection: "column", gap: 8, marginTop: 14 }}>
+                  {["Instagram · @lukasconcept", "Behance · /lukasconcept", "Pinterest · /lukasconcept", "LinkedIn · Lukas Concept"].map(s => (
+                    <div key={s} style={{ fontFamily: "Playfair Display, serif", fontSize: 18, fontWeight: 500 }}>{s}</div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
+
+function Blog({ setPage, lang }) {
+  const t = window.LK_COPY[lang].blogPage;
+  useReveal(); useParallax();
+  const imgs = [
+    "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=900&q=80&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=900&q=80&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1574484184081-afea8a62f9c5?w=900&q=80&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=900&q=80&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=900&q=80&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=900&q=80&auto=format&fit=crop",
+  ];
+  return (
+    <main className="page-enter">
+      <section className="blog-hero bg-cream">
+        <div className="wrap">
+          <div className="eyebrow reveal"><span className="dot"></span>{t.eyebrow}</div>
+          <div style={{ height: 36 }}/>
+          <h1 className="reveal">{t.h1Pre}<em>{t.h1Em}</em></h1>
+        </div>
+      </section>
+
+      <section className="bg-cream" style={{ paddingBottom: 140 }}>
+        <div className="wrap">
+          <div className="blog-featured reveal">
+            <div className="bf-image">
+              <PhotoCover src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=80&auto=format&fit=crop"
+                color="#3b3530" seed={90} parallax={0.05}/>
+            </div>
+            <div className="bf-content">
+              <div className="bf-meta"><b>{t.featuredCat}</b> · {t.featuredDate}</div>
+              <h2>{t.featuredTitle}<em>{t.featuredTitleEm}</em></h2>
+              <p className="bf-excerpt">{t.featuredExcerpt}</p>
+              <div style={{ marginTop: 32 }}>
+                <button className="btn-outline">
+                  {lang === 'tr' ? "Yazının tamamı" : "Read full piece"} <span>→</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div className="blog-list reveal">
+            {t.posts.map((p, i) => (
+              <div key={i} className="blog-card">
+                <div className="bc-image">
+                  <PhotoCover src={imgs[i]} color={["#2c4140","#7fbfc8","#3b2e22","#cfc6b3","#1f3a3a","#293a3a"][i]} seed={100 + i}/>
+                </div>
+                <div className="bc-meta"><b>{p.cat}</b> · {p.date}</div>
+                <h3>{p.title}</h3>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
+
+Object.assign(window, { About, Services, Projects, Cafe, Contact, Blog });
+
+</script>
+<script type="text/babel">
+/* eslint-disable */
+/* Lukas Concept — app shell + router */
+
+const { useState: useStateA, useEffect: useEffectA } = React;
+
+const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+  "accent": "#C8932A",
+  "surface": "cream",
+  "displayFont": "Playfair Display",
+  "showSecondary": true,
+  "ventureLayout": "horizontal"
+}/*EDITMODE-END*/;
+
+function App() {
+  const [page, setPage] = useStateA('home');
+  const [lang, setLang] = useStateA('tr');
+  const [tweaks, setTweak] = window.useTweaks
+    ? window.useTweaks(TWEAK_DEFAULTS)
+    : [TWEAK_DEFAULTS, () => {}];
+
+  // scroll to top on page change
+  useEffectA(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [page]);
+
+  // apply tweaks live via CSS vars
+  useEffectA(() => {
+    const root = document.documentElement;
+    root.style.setProperty('--gold', tweaks.accent);
+    root.style.setProperty('--gold-soft', tweaks.accent === '#C8932A' ? '#E2B45A' : tweaks.accent);
+    let s = document.getElementById('__display-font-override');
+    if (!s) { s = document.createElement('style'); s.id = '__display-font-override'; document.head.appendChild(s); }
+    s.textContent = `
+      h1, h2, h3, h4, .serif, .nav-logo-wordmark .w, .hero-title, .footer .f-brand, .pc-name, .v-name, .d-name, .menu-col h3, .mi-name, .mi-price, .stat .s-num, .timeline-row .t-year, .timeline-row .t-name, .ci-v, .founder .quote, .nav-logo-mark, .manifesto-quote, .menu-item .mi-name, .menu-item .mi-price {
+        font-family: "${tweaks.displayFont}", "Playfair Display", serif;
+      }
+    `;
+  }, [tweaks.accent, tweaks.displayFont]);
+
+  // theme detection — pages with dark hero make nav.dark
+  const theme = (page === 'cafe' || page === 'home') ? 'light' : 'light';
+
+  let CurrentPage;
+  if (page === 'home') CurrentPage = <Home setPage={setPage} lang={lang} />;
+  else if (page === 'about') CurrentPage = <About setPage={setPage} lang={lang} />;
+  else if (page === 'services') CurrentPage = <Services setPage={setPage} lang={lang} />;
+  else if (page === 'projects') CurrentPage = <Projects setPage={setPage} lang={lang} />;
+  else if (page === 'cafe') CurrentPage = <Cafe setPage={setPage} lang={lang} />;
+  else if (page === 'contact') CurrentPage = <Contact setPage={setPage} lang={lang} />;
+  else if (page === 'blog') CurrentPage = <Blog setPage={setPage} lang={lang} />;
+  else CurrentPage = <Home setPage={setPage} lang={lang} />;
+
+  return (
+    <>
+      <NavBar page={page} setPage={setPage} lang={lang} setLang={setLang} theme={theme} />
+      <div key={page}>{CurrentPage}</div>
+      <Footer setPage={setPage} lang={lang} />
+      {window.TweaksPanel && (
+        <window.TweaksPanel title="Tweaks">
+          <window.TweakSection label={lang === 'tr' ? 'Marka' : 'Brand'}>
+            <window.TweakColor
+              label={lang === 'tr' ? 'Vurgu rengi' : 'Accent'}
+              value={tweaks.accent}
+              onChange={(v) => setTweak('accent', v)}
+              options={['#C8932A','#0F3D3E','#7FBFC8','#B8553D']}
+            />
+            <window.TweakSelect
+              label={lang === 'tr' ? 'Başlık fontu' : 'Display font'}
+              value={tweaks.displayFont}
+              onChange={(v) => setTweak('displayFont', v)}
+              options={['Playfair Display','Cormorant Garamond','Fraunces','DM Serif Display']}
+            />
+          </window.TweakSection>
+          <window.TweakSection label={lang === 'tr' ? 'Dil' : 'Language'}>
+            <window.TweakRadio
+              label={lang === 'tr' ? 'Dil' : 'Language'}
+              value={lang}
+              onChange={setLang}
+              options={[{value:'tr', label:'TR'},{value:'en', label:'EN'}]}
+            />
+          </window.TweakSection>
+          <window.TweakSection label={lang === 'tr' ? 'Sayfa' : 'Page'}>
+            <window.TweakSelect
+              label={lang === 'tr' ? 'Sayfaya git' : 'Jump to page'}
+              value={page}
+              onChange={setPage}
+              options={[
+                {value:'home', label: lang === 'tr' ? 'Anasayfa' : 'Home'},
+                {value:'about', label: lang === 'tr' ? 'Hakkımızda' : 'About'},
+                {value:'services', label: lang === 'tr' ? 'Hizmetler' : 'Services'},
+                {value:'projects', label: lang === 'tr' ? 'Projeler' : 'Projects'},
+                {value:'cafe', label: lang === 'tr' ? 'Cafe' : 'Cafe'},
+                {value:'blog', label: lang === 'tr' ? 'Bülten' : 'Journal'},
+                {value:'contact', label: lang === 'tr' ? 'İletişim' : 'Contact'},
+              ]}
+            />
+          </window.TweakSection>
+        </window.TweaksPanel>
+      )}
+    </>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+
+</script>
+</body>
+</html>
